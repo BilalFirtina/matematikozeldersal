@@ -140,7 +140,7 @@ Formda KVKK onayı zorunludur; honeypot alanı vardır.
 
 - [ ] Domaini satın al ve Cloudflare'a bağla.
 - [ ] `info@matematikozeldersal.com` e-postasını kur.
-- [ ] Instagram profil URL'sini `site.ts`ye ekle (görünen adda soyisim varsa “Dilber Öğretmen” yap).
+- [x] Instagram ve LinkedIn profil URL'lerini `site.ts`ye ekle.
 - [ ] Gerçek fotoğraf(lar)ı `public/images/` içine ekle ve `site.photo`yu güncelle.
 - [ ] Google yorumlarının doğrudan linkini `site.googleReviewsUrl`ye koy.
 - [ ] Net çalışma saatlerini `site.hours`a yaz.

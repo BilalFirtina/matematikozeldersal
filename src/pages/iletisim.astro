@@ -61,6 +61,20 @@ const schemas = [
             <span class="contact-label">E-posta</span>
             <a class="contact-value" href={`mailto:${site.email}`}>{site.email}</a>
           </li>
+          {(site.instagram || site.linkedin) && (
+            <li>
+              <span class="contact-label">Sosyal medya</span>
+              <span class="contact-value">
+                {site.instagram && (
+                  <a href={site.instagram} target="_blank" rel="noopener">Instagram</a>
+                )}
+                {site.instagram && site.linkedin && ' · '}
+                {site.linkedin && (
+                  <a href={site.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+                )}
+              </span>
+            </li>
+          )}
           <li>
             <span class="contact-label">Hizmet alanı</span>
             <span class="contact-value">{site.serviceAreas.join(', ')}</span>
