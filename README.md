@@ -141,7 +141,7 @@ Formda KVKK onayı zorunludur; honeypot alanı vardır.
 - [ ] Domaini satın al ve Cloudflare'a bağla.
 - [ ] `info@matematikozeldersal.com` e-postasını kur.
 - [x] Instagram ve LinkedIn profil URL'lerini `site.ts`ye ekle.
-- [ ] Gerçek fotoğraf(lar)ı `public/images/` içine ekle ve `site.photo`yu güncelle.
+- [x] Gerçek fotoğraf(lar)ı `public/images/` içine ekle ve `site.photo`yu güncelle.
 - [ ] Google yorumlarının doğrudan linkini `site.googleReviewsUrl`ye koy.
 - [ ] Net çalışma saatlerini `site.hours`a yaz.
 - [ ] GBP'de ev adresini gizle, hizmet alanlarını 4 ilçe olarak ayarla.

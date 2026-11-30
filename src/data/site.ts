@@ -28,7 +28,7 @@ export const site = {
     'https://www.google.com/maps/search/?api=1&query=Tellidere%2C%20Seyhan%2C%20Adana',
   googleReviewsUrl:
     'https://www.google.com/maps/search/?api=1&query=Adana%20Matematik%20%C3%96zel%20Ders%20-%20Dilber%20%C3%96%C4%9Fretmen',
-  photo: '',
+  photo: '/images/dilber-ogretmen.jpg',
   photoAlt: 'Dilber Öğretmen, matematik öğretmeni',
   instagram: 'https://www.instagram.com/matematiiklendin/',
   youtube: '',

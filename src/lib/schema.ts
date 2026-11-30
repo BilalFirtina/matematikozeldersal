@@ -14,6 +14,8 @@ const areaServed = [
   { '@type': 'Country', name: 'Türkiye' },
 ];
 
+const imageUrl = absoluteUrl(site.photo || site.defaultOgImage);
+
 export function websiteSchema() {
   return {
     '@type': 'WebSite',
@@ -37,6 +39,7 @@ export function organizationSchema() {
     description: site.description,
     telephone: site.phoneDisplay,
     email: site.email,
+    image: imageUrl,
     address: {
       '@type': 'PostalAddress',
       addressLocality: site.address.locality,
@@ -78,6 +81,7 @@ export function personSchema() {
     '@id': ids.person,
     name: site.teacher,
     jobTitle: 'Matematik Öğretmeni',
+    image: imageUrl,
     description:
       'Matematik bölümü mezunu, 10 yıllık deneyimle LGS, TYT-AYT ve 5-12. sınıf matematik dersi veren öğretmen.',
     worksFor: { '@id': ids.organization },
