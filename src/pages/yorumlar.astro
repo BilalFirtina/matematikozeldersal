@@ -32,7 +32,10 @@ const schemas = [
       </p>
       <div class="btn-group mt-3">
         <a class="btn btn-primary" href={site.googleReviewsUrl} target="_blank" rel="noopener">
-          Google'da yorumları gör
+          Google'da yorum yaz
+        </a>
+        <a class="btn btn-secondary" href={site.googleBusinessUrl} target="_blank" rel="noopener">
+          Tüm yorumları gör
         </a>
         <a class="btn btn-secondary" href={waLink('Merhaba, veli yorumları ve ders süreci hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener">
           WhatsApp'tan sor
@@ -60,6 +63,12 @@ const schemas = [
           Öğrencinin adını, okulunu ya da özel bilgilerini yazmanız gerekmiyor.
           Kısa bir deneyim notu yeterli.
         </p>
+        <p>
+          <a href={site.googleReviewsUrl} target="_blank" rel="noopener">
+            Doğrudan Google yorum formunu açın
+          </a>
+          ya da yandaki QR kodu okutun.
+        </p>
         <h2>Olumsuz yorum olursa</h2>
         <p>
           Dinlerim, cevap yazarım. Bir yanlışım varsa düzeltirim. Yorum
@@ -68,6 +77,20 @@ const schemas = [
       </div>
       <aside>
         <ReviewLink />
+        <div class="card mt-2" style="text-align: center;">
+          <h3>QR ile yorum yaz</h3>
+          <img
+            src="/images/google-yorum-qr.png"
+            alt="Google'da yorum yazmak için QR kod"
+            width="180"
+            height="180"
+            loading="lazy"
+            style="margin: 0 auto 12px; border-radius: 12px;"
+          />
+          <p class="form-note">
+            Telefonunuzun kamerasıyla okutun; Google yorum formu açılır.
+          </p>
+        </div>
         <div class="card mt-2">
           <h3>Yorumlarda nelere bakabilirsiniz?</h3>
           <ul>

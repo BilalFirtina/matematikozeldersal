@@ -25,9 +25,10 @@ export const site = {
   priceNote:
     "Ücreti sitede yazmıyorum; sınıf, haftada kaç ders yapılacağı ve yüz yüze/online seçimi fiyatı değiştiriyor. WhatsApp'tan yazın, durumunuza göre net söyleyeyim.",
   mapUrl:
-    'https://www.google.com/maps/search/?api=1&query=Tellidere%2C%20Seyhan%2C%20Adana',
-  googleReviewsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Adana%20Matematik%20%C3%96zel%20Ders%20-%20Dilber%20%C3%96%C4%9Fretmen',
+    'https://www.google.com/maps/place/?q=place_id:ChIJIX67SEWJKBUR-o-YBAS2qFk',
+  googleBusinessUrl:
+    'https://www.google.com/maps/place/?q=place_id:ChIJIX67SEWJKBUR-o-YBAS2qFk',
+  googleReviewsUrl: 'https://g.page/r/CfqPmAQEtqhZEBM/review',
   photo: '/images/dilber-ogretmen-portre.jpg',
   photoAlt: "Dilber Öğretmen, Adana'da matematik öğretmeni",
   instagram: 'https://www.instagram.com/matematiiklendin/',
@@ -54,7 +55,7 @@ export const site = {
   ],
 };
 
-export const socialLinks = [site.instagram, site.youtube, site.linkedin, site.googleReviewsUrl].filter(
+export const socialLinks = [site.instagram, site.youtube, site.linkedin, site.googleBusinessUrl].filter(
   Boolean,
 );
 

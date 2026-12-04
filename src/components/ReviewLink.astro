@@ -15,12 +15,22 @@ const { compact = false } = Astro.props;
     Velilerin ve öğrencilerin yorumları Google İşletme Profili'nde. Ben siteye
     taşımıyorum; olduğu gibi orada duruyor.
   </p>
-  <a
-    class="btn btn-secondary btn-sm"
-    href={site.googleReviewsUrl}
-    target="_blank"
-    rel="noopener"
-  >
-    Google'da yorumları gör
-  </a>
+  <div class="btn-group">
+    <a
+      class="btn btn-secondary btn-sm"
+      href={site.googleBusinessUrl}
+      target="_blank"
+      rel="noopener"
+    >
+      Yorumları gör
+    </a>
+    <a
+      class="btn btn-primary btn-sm"
+      href={site.googleReviewsUrl}
+      target="_blank"
+      rel="noopener"
+    >
+      Yorum yaz
+    </a>
+  </div>
 </div>

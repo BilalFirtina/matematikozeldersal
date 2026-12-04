@@ -55,7 +55,8 @@ public/              favicon, OG görseli, header/redirect, images
 - `email`: domain e-postası (`info@matematikozeldersal.com`)
 - `photo`: örn. `/images/dilber-ogretmen.jpg` (dosyayı `public/images/` içine koyun)
 - `instagram`, `youtube`, `linkedin`: tam profil URL'leri
-- `googleReviewsUrl`: Google İşletme Profili'nin doğrudan yorum/Maps linki
+- `googleBusinessUrl`: Google İşletme Profili/Maps profil URL'si (schema `sameAs` için)
+- `googleReviewsUrl`: Google İşletme Profili'nin doğrudan yorum linki
 - `hours`: net çalışma saatleri veya “Randevu ile”
 - `formEndpoint`: Google Apps Script / form servisi URL'si (boşsa form WhatsApp'a yönlendirir)
 - `ga4Id`, `clarityId`: ölçümleme kimlikleri (boşsa hiçbir analytics yüklenmez)
@@ -142,7 +143,8 @@ Formda KVKK onayı zorunludur; honeypot alanı vardır.
 - [ ] `info@matematikozeldersal.com` e-postasını kur.
 - [x] Instagram ve LinkedIn profil URL'lerini `site.ts`ye ekle.
 - [x] Gerçek fotoğraf(lar)ı `public/images/` içine ekle ve `site.photo`yu güncelle.
-- [ ] Google yorumlarının doğrudan linkini `site.googleReviewsUrl`ye koy.
+- [x] Google yorumlarının doğrudan linkini `site.googleReviewsUrl`ye koy.
+- [x] `/yorum-yaz` yönlendirmesini ve QR kodu ekle.
 - [ ] Net çalışma saatlerini `site.hours`a yaz.
 - [ ] GBP'de ev adresini gizle, hizmet alanlarını 4 ilçe olarak ayarla.
 - [ ] Yandex kaydını sahiplen; olmuyorsa destek talebi aç.

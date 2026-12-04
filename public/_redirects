@@ -8,3 +8,5 @@
 /fiyatlar /ucretler 301
 /ucret /ucretler 301
 /sss/* /sss 301
+# QR kodları bu kısa URL'yi kullanır; Google yorum linki değişirse burayı güncelle.
+/yorum-yaz https://g.page/r/CfqPmAQEtqhZEBM/review 302
