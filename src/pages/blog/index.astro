@@ -8,7 +8,7 @@ import { webpageSchema, breadcrumbSchema } from '../../lib/schema';
 
 const title = 'Blog | Matematik ve Sınav Rehberi';
 const description =
-  "LGS, TYT-AYT, online matematik dersi ve Adana'da özel ders seçimi üzerine uygulanabilir rehberler. Dilber Öğretmen'in blog yazıları.";
+  "LGS, TYT-AYT, online matematik dersi ve Adana'da ders seçimi üzerine yazılar. Dilber Öğretmen'in sınıfta karşılaştığı sorulardan çıkan notlar.";
 const path = '/blog';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
@@ -32,7 +32,7 @@ const schemas = [
       <h1>Matematik ve Sınav Rehberi</h1>
       <p class="lead">
         LGS, TYT-AYT, online ders ve Adana'da özel ders seçimi üzerine
-        uygulanabilir yazılar. Ezber tavsiyeler yerine süreç ve yöntem.
+        yazdıklarım. Boş tavsiye yok; sınıfta işe yarayan yöntemler var.
       </p>
     </div>
   </section>
@@ -51,7 +51,7 @@ const schemas = [
 
   <CtaBand
     title="Yazıda cevabını bulamadığınız bir şey mi var?"
-    text="Sınıf, hedef ve sorunuzu WhatsApp'tan yazın; ders planı ve uygunluk için dönüş yapalım."
+    text="Sınıfı, hedefi ve sorunuzu yazın. Ders planı ve uygunluk için döneyim."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

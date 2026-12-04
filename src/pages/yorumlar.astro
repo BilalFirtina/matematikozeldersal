@@ -8,7 +8,7 @@ import { webpageSchema, breadcrumbSchema } from '../lib/schema';
 
 const title = 'Google Yorumları | Adana Matematik Özel Ders';
 const description =
-  "Adana Matematik Özel Ders - Dilber Öğretmen Google İşletme Profili yorumları. Velilerin ve öğrencilerin gerçek değerlendirmelerini inceleyin.";
+  "Dilber Öğretmen'in Google İşletme Profili'ndeki veli ve öğrenci yorumları. Yorumlar Google'da yayınlanıyor; siteye kopyalanmıyor.";
 const path = '/yorumlar';
 
 const schemas = [
@@ -25,11 +25,10 @@ const schemas = [
     <div class="container">
       <Breadcrumbs items={[{ name: 'Google Yorumları', path }]} />
       <p class="eyebrow">Veliler ve öğrenciler</p>
-      <h1>Gerçek Yorumlar, Şeffaf Süreç</h1>
+      <h1>Google Yorumları</h1>
       <p class="lead">
-        Yorumlar Google İşletme Profili'nde yayınlanıyor. Sitede yorum
-        uydurmuyoruz; gerçek deneyimleri görebileceğiniz Google bağlantısını
-        paylaşıyoruz.
+        Veliler ve öğrenciler deneyimlerini Google İşletme Profili'nde yazıyor.
+        Ben siteye yorum taşımıyorum; ne yazıldıysa orada duruyor.
       </p>
       <div class="btn-group mt-3">
         <a class="btn btn-primary" href={site.googleReviewsUrl} target="_blank" rel="noopener">
@@ -45,28 +44,26 @@ const schemas = [
   <section class="section">
     <div class="container two-col">
       <div class="prose">
-        <h2>Neden Google yorumları?</h2>
+        <h2>Neden siteye yorum koymuyorum?</h2>
         <p>
-          Google yorumları, velilerin ve öğrencilerin deneyimlerini doğrudan
-          paylaştığı bir alan. Yorumların silinmemesi, düzenlenmemesi ve
-          filtrelenmemesi bizim için önemli. Bu yüzden site üzerinde ayrı bir
-          “müşteri yorumu” kurgusu kullanmıyoruz.
+          Google'da yorum silinmiyor, düzenlenmiyor, seçilmiyor. Benim hoşuma
+          gideni alıp buraya taşımak doğru olmaz. O yüzden bağlantıyı veriyorum;
+          isteyen orada okur.
         </p>
         <h2>Yorum bırakmak isterseniz</h2>
         <ol>
           <li>Google İşletme Profili sayfasını açın.</li>
-          <li>“Yorum yaz” veya “Değerlendir” seçeneğine tıklayın.</li>
-          <li>Deneyiminizi kısa ve açık şekilde paylaşın.</li>
+          <li>“Yorum yaz” ya da “Değerlendir” seçeneğine tıklayın.</li>
+          <li>Deneyiminizi kısa ve açık şekilde yazın.</li>
         </ol>
         <p>
-          Yorumlarınızda öğrencinin adı, okulu veya özel bilgileri paylaşmanız
-          gerekmez. Kısa bir deneyim notu yeterli.
+          Öğrencinin adını, okulunu ya da özel bilgilerini yazmanız gerekmiyor.
+          Kısa bir deneyim notu yeterli.
         </p>
-        <h2>Yorumlara nasıl yaklaşıyoruz?</h2>
+        <h2>Olumsuz yorum olursa</h2>
         <p>
-          Olumsuz bir deneyim varsa dinlemek ve çözmek isteriz. Yorumlara kısa,
-          saygılı ve çözüm odaklı yanıt veriyoruz. Yorum karşılığında indirim
-          veya hediye teklif etmiyoruz.
+          Dinlerim, cevap yazarım. Bir yanlışım varsa düzeltirim. Yorum
+          karşılığında indirim ya da hediye teklif etmiyorum.
         </p>
       </div>
       <aside>
@@ -75,13 +72,13 @@ const schemas = [
           <h3>Yorumlarda nelere bakabilirsiniz?</h3>
           <ul>
             <li>Öğretmenin iletişimi</li>
-            <li>Dersin planlı ilerleyip ilerlemediği</li>
+            <li>Dersin düzenli ilerleyip ilerlemediği</li>
             <li>Ödev ve takip düzeni</li>
             <li>Veli bilgilendirmesi</li>
             <li>Öğrencinin motivasyonu</li>
           </ul>
           <p class="form-note">
-            Yorumlar kişisel deneyimdir; her öğrencinin sonucu aynı olmayabilir.
+            Yorumlar kişisel deneyim. Her çocuğun sonucu aynı olmaz.
           </p>
         </div>
       </aside>
@@ -89,8 +86,8 @@ const schemas = [
   </section>
 
   <CtaBand
-    title="Deneyimi siz de konuşarak değerlendirin."
-    text="Sınıf, hedef ve beklentinizi paylaşın; ders sürecini ve uygunluğu birlikte netleştirelim."
+    title="Deneyimi konuşarak değerlendirin."
+    text="Sınıfı, hedefi ve beklentiyi yazın. Dersi ve uygunluğu konuşalım."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

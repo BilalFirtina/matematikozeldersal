@@ -5,8 +5,8 @@
   "lang": "tr-TR",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f7f2e8",
-  "theme_color": "#0e5a54",
+  "background_color": "#faf7f0",
+  "theme_color": "#191714",
   "icons": [
     {
       "src": "/favicon.svg",

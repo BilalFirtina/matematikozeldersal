@@ -3,13 +3,13 @@ export const site = {
   brand: 'Adana Matematik Özel Ders',
   legalName: 'Adana Matematik Özel Ders - Dilber Öğretmen',
   teacher: 'Dilber Öğretmen',
-  tagline: 'Birebir, planlı, ölçülebilir matematik.',
+  tagline: 'Matematiği sırayla ve sabırla çalışıyoruz.',
   description:
-    "Adana'da Seyhan, Çukurova, Yüreğir ve Sarıçam'da yüz yüze; Türkiye geneli online LGS, TYT-AYT ve okul matematiği özel dersi. Dilber Öğretmen, 10 yıllık deneyim.",
+    "Adana'da Seyhan, Çukurova, Yüreğir ve Sarıçam'da yüz yüze; Türkiye geneli online LGS, TYT-AYT ve okul matematiği özel dersi. 10 yıldır matematik öğretiyorum.",
   phoneDisplay: '0542 480 42 54',
   phoneHref: 'tel:+905424804254',
   whatsapp: '905424804254',
-  whatsappText: 'Merhaba, Adana matematik özel ders hakkında bilgi almak istiyorum.',
+  whatsappText: 'Merhaba, matematik özel dersi hakkında bilgi almak istiyorum.',
   email: 'info@matematikozeldersal.com',
   address: {
     locality: 'Seyhan',
@@ -23,13 +23,13 @@ export const site = {
   experience: '10 yıl',
   hours: 'Randevu ile',
   priceNote:
-    "Ücretler sitede yayınlanmaz. Sınıf düzeyi, ders sıklığı, yüz yüze/online seçimi ve paket süresine göre güncel bilgi WhatsApp'tan paylaşılır.",
+    "Ücreti sitede yazmıyorum; sınıf, haftada kaç ders yapılacağı ve yüz yüze/online seçimi fiyatı değiştiriyor. WhatsApp'tan yazın, durumunuza göre net söyleyeyim.",
   mapUrl:
     'https://www.google.com/maps/search/?api=1&query=Tellidere%2C%20Seyhan%2C%20Adana',
   googleReviewsUrl:
     'https://www.google.com/maps/search/?api=1&query=Adana%20Matematik%20%C3%96zel%20Ders%20-%20Dilber%20%C3%96%C4%9Fretmen',
-  photo: '/images/dilber-ogretmen.jpg',
-  photoAlt: 'Dilber Öğretmen, matematik öğretmeni',
+  photo: '/images/dilber-ogretmen-portre.jpg',
+  photoAlt: "Dilber Öğretmen, Adana'da matematik öğretmeni",
   instagram: 'https://www.instagram.com/matematiiklendin/',
   youtube: '',
   linkedin: 'https://www.linkedin.com/in/dilber-f%C4%B1rt%C4%B1na-5915a7261/',
@@ -40,13 +40,17 @@ export const site = {
   nav: [
     { href: '/adana-matematik-ozel-ders', label: 'Adana' },
     { href: '/online-matematik-ozel-ders', label: 'Online' },
-    { href: '/lgs-matematik-ozel-ders', label: 'LGS' },
-    { href: '/tyt-matematik-ozel-ders', label: 'TYT' },
-    { href: '/ayt-matematik-ozel-ders', label: 'AYT' },
-    { href: '/sinav-koclugu', label: 'Koçluk' },
     { href: '/hakkimda', label: 'Hakkımda' },
     { href: '/blog', label: 'Blog' },
     { href: '/iletisim', label: 'İletişim' },
+  ],
+  programNav: [
+    { href: '/lgs-matematik-ozel-ders', label: 'LGS Matematik' },
+    { href: '/tyt-matematik-ozel-ders', label: 'TYT Matematik' },
+    { href: '/ayt-matematik-ozel-ders', label: 'AYT Matematik' },
+    { href: '/okul-matematigi-ozel-ders', label: 'Okul Matematiği' },
+    { href: '/sinav-koclugu', label: 'Sınav Koçluğu' },
+    { href: '/ucretler', label: 'Ücretler' },
   ],
 };
 

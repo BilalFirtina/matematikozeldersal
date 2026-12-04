@@ -11,7 +11,7 @@ import { webpageSchema, serviceSchema, faqSchema, breadcrumbSchema } from '../li
 
 const title = 'Sınav Koçluğu | LGS ve YKS | Dilber Öğretmen';
 const description =
-  "LGS ve YKS için sınav koçluğu: haftalık plan, deneme analizi, ödev takibi ve veli iletişimi. Adana'da yüz yüze veya online. Dilber Öğretmen.";
+  "LGS ve YKS için sınav koçluğu: haftalık plan, deneme analizi, ödev takibi ve veli iletişimi. Adana'da yüz yüze ya da online.";
 const path = '/sinav-koclugu';
 
 const schemas = [
@@ -48,8 +48,9 @@ const facts = [
       <p class="eyebrow">LGS · YKS</p>
       <h1>Sınav Koçluğu</h1>
       <p class="lead">
-        Haftalık plan, deneme analizi, ödev takibi ve veli iletişimini birlikte
-        yürüten bir takip programı. Matematik dersini destekler; yerine geçmez.
+        Ders çalışma düzeni oturmadıysa ders saati tek başına yetmiyor. Haftalık
+        planı kuruyor, ödevi takip ediyor, deneme sonrası bakıyoruz. Matematik
+        dersini destekler; yerine geçmez.
       </p>
       <div class="btn-group mt-3">
         <a class="btn btn-primary" href={waLink('Merhaba, sınav koçluğu hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener">
@@ -71,29 +72,28 @@ const facts = [
       <div class="prose">
         <h2>Sınav koçluğu neyi kapsar?</h2>
         <p>
-          Sınav koçluğu; öğrencinin haftalık çalışma planını kurmak, ödev ve
-          deneme takibini yapmak, sınav stratejisini netleştirmek ve veliyle
-          düzenli iletişim kurmak üzerine odaklanır.
+          Çocuğun haftasını birlikte kuruyoruz. Hangi gün ne çalışacak, ödev ne
+          zaman bitecek, deneme ne zaman olacak; bunları yazıyoruz. Ben de
+          takip ediyorum.
         </p>
         <ul>
           <li>Haftalık çalışma planı ve kontrolü</li>
           <li>Deneme sonrası analiz</li>
           <li>Ödev ve tekrar takibi</li>
           <li>Sınav stratejisi ve zaman yönetimi</li>
-          <li>Veli ile kısa ve düzenli geri bildirim</li>
+          <li>Veli ile kısa ve düzenli iletişim</li>
         </ul>
         <h2>Neyi kapsamaz?</h2>
         <p>
-          Sınav koçluğu psikolojik danışmanlık veya terapi değildir. Kaygı,
-          motivasyon veya ruh sağlığıyla ilgili ciddi bir ihtiyaç varsa ilgili
-          uzmana yönlendirme yapılır. Koçluk; çalışma düzeni ve takip
-          sorumluluğunu taşır.
+          Koçluk psikolojik danışmanlık ya da terapi değil. Kaygı, motivasyon ya
+          da ruh sağlığıyla ilgili ciddi bir şey varsa doğru uzmana
+          yönlendiriyorum. Benim işim çalışma düzeni ve takip.
         </p>
         <h2>Matematik dersiyle nasıl birleşir?</h2>
         <p>
-          Matematik dersinde konu ve soru çözümü öne çıkar. Koçlukta ise haftalık
-          plan, ödev düzeni ve deneme analizi takip edilir. İhtiyaca göre ikisi
-          birlikte ya da yalnızca koçluk şeklinde planlanabilir.
+          Derste konu ve soru çözümü öne çıkar. Koçlukta plan, ödev düzeni ve
+          deneme analizi var. İkisini birlikte yürütmek de sadece koçluk yapmak
+          da mümkün.
         </p>
         <h2>Kimler için uygun?</h2>
         <ul>
@@ -106,44 +106,45 @@ const facts = [
       <aside class="card">
         <h3>Haftalık akış</h3>
         <ol>
-          <li>Pazar/başlangıç: haftalık plan paylaşılır.</li>
-          <li>Hafta içi: ödev ve soru takibi yapılır.</li>
-          <li>Deneme sonrası: yanlış analizi ve hedef güncellemesi.</li>
-          <li>Hafta sonu: kısa değerlendirme ve veli bilgilendirmesi.</li>
+          <li>Hafta başında planı paylaşıyorum.</li>
+          <li>Hafta içi ödev ve soru takibi yapıyorum.</li>
+          <li>Deneme sonrası yanlışları ayırıyor, hedefi güncelliyoruz.</li>
+          <li>Hafta sonu kısa değerlendirme ve veliye bilgi.</li>
         </ol>
         <p class="form-note">
-          Takip sıklığı ve iletişim kanalı başlangıçta netleştirilir.
+          Takip sıklığını ve nasıl yazışacağımızı başta konuşuyoruz.
         </p>
         <a class="btn btn-secondary btn-sm" href="/yontem">Yöntemi gör</a>
       </aside>
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Süreç</p>
+        <p class="eyebrow">İlk üç adım</p>
         <h2>Koçluk nasıl başlıyor?</h2>
       </div>
       <div class="steps">
         <div class="step">
           <h3>Tanışma</h3>
           <p>
-            Hedef, mevcut düzen, okul takvimi ve veli beklentisi konuşulur.
+            Hedefi, mevcut düzeni, okul takvimini ve velinin beklentisini
+            konuşuyoruz.
           </p>
         </div>
         <div class="step">
           <h3>Plan</h3>
           <p>
-            Haftalık ders, ödev ve deneme planı birlikte kurulur; gerçekçi
-            hedefler belirlenir.
+            Haftalık ders, ödev ve deneme planını birlikte kuruyoruz. Hedefi
+            gerçekçi tutuyoruz.
           </p>
         </div>
         <div class="step">
           <h3>Takip</h3>
           <p>
-            Plan uygulanır, deneme sonuçları analiz edilir ve veliyle düzenli
-            geri bildirim paylaşılır.
+            Planı uyguluyoruz. Deneme sonuçlarına bakıyor, veliye düzenli bilgi
+            veriyorum.
           </p>
         </div>
       </div>
@@ -154,21 +155,21 @@ const facts = [
     <div class="container two-col">
       <div>
         <p class="eyebrow">Güven</p>
-        <h2>Şeffaf takip, gerçekçi hedef</h2>
+        <h2>Ne vaat ediyorum?</h2>
         <p class="lead">
-          Koçlukta “garanti net” vaadi yok. Haftalık plan, ödev takibi ve deneme
-          analiziyle süreç görünür hale geliyor.
+          “Garanti net” diye bir şey yok. Haftalık plan, ödev takibi ve deneme
+          analiziyle ne yaptığımızı görüyorsunuz.
         </p>
         <p>
-          Veliler, Google İşletme Profili'ndeki yorumları inceleyebilir; süreçle
-          ilgili soruları doğrudan WhatsApp'tan sorabilir.
+          Google İşletme Profili'ndeki yorumları okuyabilir, aklınıza takılanı
+          doğrudan WhatsApp'tan sorabilirsiniz.
         </p>
       </div>
       <ReviewLink />
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Sıkça sorulanlar</p>
@@ -179,8 +180,8 @@ const facts = [
   </section>
 
   <CtaBand
-    title="Sınav dönemini plansız geçirmeyin."
-    text="Hedef, sınıf ve mevcut düzeninizi yazın; koçluk ve matematik desteğini birlikte planlayalım."
+    title="Sınav dönemini bir planla geçirelim."
+    text="Hedefi, sınıfı ve mevcut düzeni yazın. Koçluk mu, matematik dersi mi, ikisi mi; konuşalım."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

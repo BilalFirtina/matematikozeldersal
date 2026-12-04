@@ -16,11 +16,12 @@ const date = post.data.pubDate.toLocaleDateString('tr-TR', {
 <a class="post-card" href={`/blog/${post.id}`}>
   <div class="post-meta">
     <span class="tag">{post.data.category}</span>
-    <span>{date}</span>
-    <span>·</span>
+    <time datetime={post.data.pubDate.toISOString()}>{date}</time>
     <span>{post.data.readingTime}</span>
   </div>
-  <h3>{post.data.title}</h3>
-  <p>{post.data.description}</p>
-  <span class="program-link">Yazıyı oku →</span>
+  <div class="post-body">
+    <h3>{post.data.title}</h3>
+    <p>{post.data.description}</p>
+    <span class="program-link">Yazıyı oku →</span>
+  </div>
 </a>

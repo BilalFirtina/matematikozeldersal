@@ -3,235 +3,235 @@ export type Faq = { q: string; a: string };
 export const homeFaqs: Faq[] = [
   {
     q: 'Dersler yüz yüze mi, online mı yapılıyor?',
-    a: "İkisi de mümkün. Adana'da Seyhan, Çukurova, Yüreğir ve Sarıçam'da yüz yüze; Türkiye'nin her yerinden Google Meet veya Zoom üzerinden online ders veriyorum. Dersler birebir ve 60 dakikadır.",
+    a: "İkisi de olur. Adana'da Seyhan, Çukurova, Yüreğir ve Sarıçam'da eve geliyorum; Adana dışındaysanız Google Meet veya Zoom'dan ders yapıyoruz. Dersler tek öğrenciyle ve 60 dakika.",
   },
   {
     q: 'Hangi sınıf ve sınavlara ders veriyorsunuz?',
-    a: '5-12. sınıf matematik, 8. sınıf LGS, 9-12. sınıf ve mezun öğrenciler için TYT-AYT matematik ve sınav koçluğu desteği veriyorum.',
+    a: '5. sınıftan 12. sınıfa kadar matematik. 8. sınıfta LGS, 9-12 ve mezun öğrencilerde TYT-AYT hazırlıyorum. Sınav koçluğu da ayrıca yapıyorum.',
   },
   {
     q: 'İlk görüşmede ne yapıyoruz?',
-    a: "Kısa bir tanışma görüşmesinde öğrencinin sınıfını, hedefini, okul takvimini ve matematikte zorlandığı noktaları konuşuyoruz. Ardından seviye tespiti ve ders planı için yol haritası çıkarıyoruz.",
+    a: "Önce kısa bir tanışma. Çocuğun sınıfını, hedefini, okulda hangi konuda zorlandığını soruyorum. Sonra seviyesini ölçüp nereden başlayacağımızı söylüyorum.",
   },
   {
     q: 'Ücretler ne kadar?',
-    a: "Ücretler sitede yayınlanmıyor. Sınıf düzeyi, ders sıklığı, yüz yüze/online seçimi ve paket süresine göre değişiyor. Güncel bilgiyi WhatsApp'tan paylaşıyorum.",
+    a: "Ücreti sitede yazmıyorum. Sınıf, haftada kaç ders yapacağınız ve yüz yüze mi online mı olduğu fiyatı değiştiriyor. WhatsApp'tan yazın, size net söyleyeyim.",
   },
   {
     q: 'Dersler nerede yapılıyor?',
-    a: "Yüz yüze dersler öğrencinin evinde veya Seyhan/Tellidere çevresindeki ders alanında yapılıyor. Tam adres, randevu onayından sonra paylaşılıyor. Online derslerde Google Meet veya Zoom kullanılıyor.",
+    a: "Yüz yüze dersler öğrencinin evinde veya Seyhan/Tellidere çevresindeki ders yerinde oluyor. Tam adresi randevu kesinleşince veriyorum. Online dersler Google Meet ya da Zoom'da.",
   },
   {
     q: 'Veliler gelişimi nasıl takip ediyor?',
-    a: 'Her dersin konusu ve ödevi WhatsApp üzerinden paylaşılıyor. Aylık olarak işlenen konular, ödev takibi ve deneme sonuçlarını özetleyen kısa bir veli raporu hazırlanıyor.',
+    a: "Her dersin ardından işlediğimiz konuyu ve ödevi WhatsApp'tan yazıyorum. Ayda bir de kısa bir rapor gönderiyorum: hangi konular bitti, ödevler nasıl gitti, denemede ne değişti.",
   },
 ];
 
 export const adanaFaqs: Faq[] = [
   {
     q: "Adana'da hangi ilçelere yüz yüze ders veriyorsunuz?",
-    a: 'Seyhan, Çukurova, Yüreğir ve Sarıçam. Dersler öğrencinin evinde veya Seyhan/Tellidere çevresindeki ders alanında yapılabiliyor. Ulaşım ve saat planı görüşmede netleştiriliyor.',
+    a: 'Seyhan, Çukurova, Yüreğir ve Sarıçam. Ders öğrencinin evinde ya da Seyhan/Tellidere’deki ders yerinde olabilir. Yol ve saat durumunu görüşürken netleştiriyoruz.',
   },
   {
     q: 'Adresiniz tam olarak nerede?',
-    a: "Yüz yüze derslerde güvenlik ve mahremiyet için tam adres sitede yayınlanmıyor. Randevu onayından sonra konum ve ulaşım bilgisi paylaşılıyor.",
+    a: 'Güvenlik için tam adresi sitede yazmıyorum. Randevu netleşince konumu ve nasıl geleceğinizi paylaşıyorum.',
   },
   {
     q: 'Dersler öğrencinin evinde mi yapılıyor?',
-    a: "Öğrencinin evinde ders mümkün. Bu durumda velinin evde bulunmasını önemsiyorum. Alternatif olarak Seyhan/Tellidere çevresindeki ders alanında da ders yapılabiliyor.",
+    a: 'Olur. Eve gittiğimde velinin evde olmasını istiyorum. İsterseniz ders Seyhan/Tellidere çevresindeki ders yerinde de yapılabilir.',
   },
   {
     q: 'Dersane misiniz?',
-    a: 'Hayır. Birebir özel ders veriyorum; kalabalık sınıf veya dersane formatı yok. Dersler tek öğrenciyle, öğrencinin ihtiyacına göre planlanıyor.',
+    a: 'Hayır, dersane değilim. Tek öğrenciyle, o çocuğun eksiğine göre ders yapıyorum. Kalabalık sınıf yok.',
   },
   {
     q: 'Adana dışından online ders alabilir miyim?',
-    a: "Evet. Türkiye'nin her yerinden online ders alabilirsiniz. Adana'da yüz yüze, Adana dışında online seçenek en sık tercih edilen model.",
+    a: 'Alabilirsiniz. Adana dışındaysanız zaten en çok online tercih ediliyor. Adana içinde yol uzunsa da online konuşabiliyoruz.',
   },
   {
     q: 'Yüz yüze derslerde iptal nasıl işliyor?',
-    a: 'Ders saatinden en az 24 saat önce yapılan iptallerde yeni saat planlanabiliyor. Ayrıntılı koşullar ders başlamadan önce yazılı olarak paylaşılıyor.',
+    a: 'Dersten en az 24 saat önce haber verirseniz yeni bir saat koyuyoruz. Koşulları ders başlamadan yazılı olarak da paylaşıyorum.',
   },
 ];
 
 export const onlineFaqs: Faq[] = [
   {
     q: 'Online dersler hangi platformda yapılıyor?',
-    a: 'Google Meet veya Zoom üzerinden, 60 dakikalık birebir ders. Ekran paylaşımı, dijital not ve soru çözümü kullanılıyor.',
+    a: 'Google Meet ya da Zoom. 60 dakika, birebir. Ekranı paylaşıyorum, soruyu birlikte açıyoruz; öğrenci kendi kâğıdında çözüyor.',
   },
   {
     q: 'Online ders yüz yüze kadar verimli olur mu?',
-    a: 'Birebir online ders, doğru planlama ve düzenli takip olduğunda etkili olabilir. Ders sırasında öğrenci aktif soru çözüyor; ders sonrası ödev WhatsApp üzerinden takip ediliyor.',
+    a: 'Doğru öğrenciyle olur. Öğrencinin ekranda kalması, soru çözmesi ve ödevi yapması şart. Derste sadece izleyen bir öğrenci varsa online ders zor yürür; bunu ilk görüşmede konuşuyoruz.',
   },
   {
     q: 'Hangi teknik ekipman gerekiyor?',
-    a: 'Kamera ve mikrofonu olan bir bilgisayar veya tablet, stabil internet ve sessiz bir ortam yeterli. Ders öncesi bağlantı testi yapıyoruz.',
+    a: 'Kamera ve mikrofonu olan bir bilgisayar ya da tablet, düzgün bir internet ve sessiz bir oda yeterli. Dersten önce bağlantıyı birlikte test ediyoruz.',
   },
   {
     q: 'Veliler online derse katılabilir mi?',
-    a: 'Evet. Özellikle ilk derste velinin derse katılmasını ve süreci görmesini öneriyorum. Sonraki derslerde dilerseniz kısa aralıklarla katılabilirsiniz.',
+    a: 'Katılabilir. Özellikle ilk derste velinin yanında olmasını istiyorum; dersin nasıl geçtiğini görsün. Sonraki derslerde de ara ara katılabilirsiniz.',
   },
   {
     q: 'Online derslerde ödev ve takip nasıl oluyor?',
-    a: 'Her dersin sonunda konu ve ödev özeti WhatsApp üzerinden paylaşılıyor. Ödevler bir sonraki derste kontrol ediliyor; aylık veli raporu hazırlanıyor.',
+    a: "Her dersin sonunda konuyu ve ödevi WhatsApp'tan yazıyorum. Ödevi bir sonraki derste kontrol ediyoruz. Ayda bir veli raporu hazırlıyorum.",
   },
   {
     q: 'Online ders ücreti yüz yüze ile aynı mı?',
-    a: 'Ücretler sitede yayınlanmıyor. Online ve yüz yüze dersler için güncel bilgi, sınıf düzeyi ve paket süresine göre WhatsApp üzerinden paylaşılıyor.',
+    a: "Ücreti sitede yazmıyorum. Online ve yüz yüze için ayrı ayrı, sınıf ve paket süresine göre WhatsApp'tan net bilgi veriyorum.",
   },
 ];
 
 export const lgsFaqs: Faq[] = [
   {
     q: 'LGS matematik dersleri kaçıncı sınıflar için?',
-    a: 'Ağırlıklı olarak 8. sınıf öğrencileri için. 7. sınıftan itibaren temel eksikleri kapatmak isteyen öğrencilerle de çalışılabilir.',
+    a: 'Genelde 8. sınıflarla çalışıyorum. 7. sınıfta temeli eksikse erkenden başlamak da mantıklı; acele etmeden açığı kapatıyoruz.',
   },
   {
     q: 'Yeni nesil sorulara nasıl hazırlanıyoruz?',
-    a: 'Konu anlatımından sonra soruyu okuma, modelleme, veriyi ayırma ve çözümü kontrol etme rutini üzerinde çalışıyoruz. Her hafta düzenli soru çözümü ve deneme analizi yapılıyor.',
+    a: 'Önce soruyu okumayı öğreniyoruz: ne veriyor, ne istiyor, hangi bilgi gereksiz? Sonra model kuruyoruz, işlemi yapıyoruz ve cevabı geri kontrol ediyoruz. Haftada düzenli soru çözmeden bu alışkanlık oturmuyor.',
   },
   {
     q: 'Net artışı garanti mi?',
-    a: 'Hayır, garanti vermiyorum. Her öğrencinin başlangıç seviyesi, çalışma düzeni ve sınav performansı farklı. Hedef, düzenli takip ve doğru yöntemle ilerlemek.',
+    a: 'Garanti vermiyorum. Çocuğun başladığı yer, çalışma düzeni ve sınav günü farklı. Ben düzenli takip ederim, eksiği söylerim; net artışı emekle gelir.',
   },
   {
     q: 'LGS için haftada kaç ders önerilir?',
-    a: 'Öğrencinin seviyesine ve okul programına göre haftada 1 veya 2 ders planlanabiliyor. Sınav döneminde ihtiyaç olursa yoğunlaştırılmış program yapılabilir.',
+    a: 'Çoğu öğrenci haftada 1 veya 2 dersle başlıyor. Okul yoğunsa 1, sınav yaklaştıysa 2 ders daha iyi oluyor. Gerektiğinde programı sıklaştırıyoruz.',
   },
   {
     q: 'Deneme analizi nasıl yapılıyor?',
-    a: 'Yanlışlar konu, soru tipi ve dikkat hatası olarak sınıflandırılıyor. Ardından eksik konu için çalışma ve bir sonraki deneme için hedef belirleniyor.',
+    a: 'Yanlışa “yanlış” deyip geçmiyorum. Konu eksiği mi, soruyu anlamama mı, işlem hatası mı, yoksa dikkatsizlik mi? Ayırıyoruz. Sonraki hafta ona göre çalışıyoruz.',
   },
   {
     q: 'LGS matematik online alınabilir mi?',
-    a: 'Evet. Adana dışındaysanız veya yüz yüze plan uymuyorsa online LGS matematik dersi alabilirsiniz.',
+    a: 'Alınabilir. Adana dışındaysanız ya da yüz yüze saat uymuyorsa online LGS dersi yapıyoruz.',
   },
 ];
 
 export const tytFaqs: Faq[] = [
   {
     q: 'TYT matematik dersleri kimler için?',
-    a: '9-12. sınıf öğrencileri ve mezunlar için. Temel eksikleri olan öğrencilerden net artırmak isteyenlere kadar seviyeye göre plan yapılıyor.',
+    a: '9-12. sınıf öğrencileri ve mezunlar için. Temeli zayıf olanla da net artırmak isteyenle de ayrı plan yapıyorum.',
   },
   {
     q: 'Temelim çok zayıf, başlayabilir miyim?',
-    a: 'Evet. Önce seviye tespiti yapıyor, temel işlem ve konu eksiklerini sıraya koyuyoruz. Her öğrenci sıfırdan değil, kendi seviyesinden başlıyor.',
+    a: 'Başlayabilirsiniz. Önce nerede durduğunuza bakıyorum. İşlem hatası mı, konu eksiği mi, yoksa soruyu mu okuyamıyor? Sırayla gidiyoruz. Herkes sıfırdan değil, kendi yerinden başlıyor.',
   },
   {
     q: 'TYT matematikte net nasıl artırılır?',
-    a: 'Konu eksiğini kapatmak, soru tipi pratiği yapmak, süre tutmak ve deneme analizini düzenli yapmak gerekir. Derslerde bu dörtlüyü birlikte yürütüyoruz.',
+    a: 'Dört şey lazım: konu eksiğini kapatmak, soru tipini tanımak, süre tutmak ve denemeyi analiz etmek. Derslerde bunları sırayla yapıyoruz.',
   },
   {
     q: 'Geometri de dahil mi?',
-    a: 'TYT matematik kapsamındaki konular öğrencinin ihtiyacına göre planlanıyor. Geometri ihtiyacınız varsa görüşmede ayrıca netleştiriyoruz.',
+    a: 'TYT kapsamında ihtiyaç varsa plana koyuyorum. İlk görüşmede geometri eksiğini ayrıca konuşuyoruz.',
   },
   {
     q: 'Haftada kaç saat ders almalıyım?',
-    a: 'Okul yoğunluğu, hedef ve mevcut net seviyesine göre değişir. Çoğu öğrenci için haftada 1-2 ders başlangıç için yeterli; sınav döneminde artırılabilir.',
+    a: 'Okul durumuna göre değişiyor. Çoğu öğrenci haftada 1-2 dersle başlıyor; sınav döneminde artırıyoruz.',
   },
   {
     q: 'Online TYT matematik mümkün mü?',
-    a: 'Evet. Türkiye geneli online TYT matematik dersi veriyorum. Dersler 60 dakika, birebir ve ekran paylaşımlı.',
+    a: 'Mümkün. Türkiye geneli online TYT dersi veriyorum. 60 dakika, birebir, ekran paylaşımlı.',
   },
 ];
 
 export const aytFaqs: Faq[] = [
   {
     q: 'AYT matematik dersleri kimler için?',
-    a: '11-12. sınıf ve mezun öğrenciler için. Özellikle sayısal hedefi olan, AYT matematikte derinleşmek isteyen öğrencilerle çalışıyorum.',
+    a: 'Genelde 11-12. sınıf ve mezunlar. Sayısal hedefi olan, AYT’de daha zor soru görmek isteyen öğrencilerle çalışıyorum.',
   },
   {
     q: 'AYT matematikte hangi konulara öncelik verilmeli?',
-    a: 'Öğrencinin hedef bölümü, mevcut neti ve konu eksiklerine göre değişir. İlk adımda seviye tespiti yapıp konu önceliğini birlikte belirliyoruz.',
+    a: 'Hedef bölüme ve mevcut nete bakıyorum. Herkes için aynı sıra yok. İlk derste hangi konudan başlayacağımızı netleştiriyoruz.',
   },
   {
     q: 'Zor sorularda takılıyorum, ne yapmalıyım?',
-    a: 'Uzun sorularda problemi parçalara ayırma, veriyi not alma ve çözümü geri kontrol etme alışkanlığı kazandırıyoruz. Düzenli soru çözümü olmadan bu beceri oturmaz.',
+    a: 'Uzun soruyu baştan çözmeye çalışmak yerine parçalara ayırıyoruz. Veriyi yazıyoruz, ne istendiğini işaretliyoruz, sonra işleme geçiyoruz. Sonucu da geri kontrol ediyoruz. Bu, düzenli soru çözmeden oturmuyor.',
   },
   {
     q: 'AYT matematik için haftada kaç ders gerekir?',
-    a: 'Hedefe ve mevcut seviyeye göre değişir. Haftada 1-2 ders ve düzenli ödev takibi başlangıç için yaygın; sınav yaklaşırken program yoğunlaştırılabilir.',
+    a: 'Hedefe ve mevcut seviyeye göre değişiyor. Haftada 1-2 ders ve düzenli ödev çoğu öğrenciye başlangıçta yetiyor; sınav yaklaşınca sıklaştırıyoruz.',
   },
   {
     q: 'AYT matematik online alınabilir mi?',
-    a: 'Evet. Online AYT matematik dersleri Google Meet veya Zoom üzerinden 60 dakika olarak yapılıyor.',
+    a: 'Alınabilir. Online AYT dersleri Google Meet ya da Zoom’dan 60 dakika olarak yapılıyor.',
   },
   {
     q: 'Net artışı için garanti veriyor musunuz?',
-    a: 'Hayır. Garanti yerine düzenli takip, gerçekçi hedef ve ölçülebilir ilerleme sunuyorum. Sonuç; öğrencinin emeği, devamlılığı ve sınav performansına bağlı.',
+    a: 'Hayır. “Şu kadar net artar” diyemem. Düzenli çalışırız, denemeleri takip ederiz, eksiği görürüz; ama sınav sonucunu kimse garanti edemez.',
   },
 ];
 
 export const coachingFaqs: Faq[] = [
   {
     q: 'Sınav koçluğu tam olarak neyi kapsıyor?',
-    a: 'Haftalık çalışma planı, ödev takibi, deneme analizi, motivasyon görüşmeleri ve veli ile düzenli iletişim. Matematik dersinin dışında kalan çalışma düzenini yönetmeye odaklanır.',
+    a: 'Haftalık planı çıkarıyoruz, ödevleri takip ediyorum, deneme sonrası bakıyoruz, veliye düzenli bilgi veriyorum. Dersin dışında kalan çalışma düzeniyle ilgileniyorum.',
   },
   {
     q: 'Sınav koçluğu psikolojik danışmanlık mı?',
-    a: 'Hayır. Sınav koçluğu; planlama, takip ve çalışma düzeni desteğidir. Kaygı veya ruh sağlığı ile ilgili ciddi bir ihtiyaç varsa ilgili uzmana yönlendirme yapılır.',
+    a: 'Değil. Koçluk; planlama, takip ve çalışma düzeni desteği. Kaygı ya da ruh sağlığıyla ilgili ciddi bir ihtiyaç varsa sizi doğru uzmana yönlendiriyorum.',
   },
   {
     q: 'Koçluk matematik dersinden ayrı mı?',
-    a: 'Ayrı da alınabilir, matematik dersiyle birlikte de yürütülebilir. Derste konu anlatımı, koçlukta ise haftalık plan ve takip öne çıkar.',
+    a: 'İkisi de olur. Matematik dersiyle birlikte yürütmek daha kolay. Derste konu anlatımı, koçlukta plan ve takip öne çıkıyor.',
   },
   {
-    q: 'Veliler sürece dahil mi?',
-    a: 'Evet. Veli ile düzenli iletişim kuruluyor; öğrencinin haftalık planı, ödev durumu ve deneme sonuçları şeffaf şekilde paylaşılıyor.',
+    q: 'Velilerle iletişim nasıl oluyor?',
+    a: 'Evet, veliyle konuşuyorum. Haftalık planı, ödevin durumunu ve deneme sonucunu olduğu gibi paylaşıyorum.',
   },
   {
     q: 'Koçluk online yapılabilir mi?',
-    a: 'Evet. Online görüşmeler Google Meet veya Zoom üzerinden yapılabilir. Yüz yüze görüşme Adana’da planlanabilir.',
+    a: 'Yapılabilir. Online görüşmeler Google Meet ya da Zoom’dan oluyor. Adana’da yüz yüze görüşme de planlayabiliriz.',
   },
   {
     q: 'Koçluk için hangi sınıflar uygun?',
-    a: 'LGS’ye hazırlanan 8. sınıf, TYT-AYT’ye hazırlanan 11-12. sınıf ve mezun öğrenciler için uygundur.',
+    a: 'LGS’ye hazırlanan 8. sınıflar, TYT-AYT’ye hazırlanan 11-12. sınıflar ve mezunlar için uygun.',
   },
 ];
 
 export const schoolFaqs: Faq[] = [
   {
     q: '5-12. sınıf matematik dersleri kimler için?',
-    a: 'Okul müfredatına paralel destek isteyen, yazılı sınavlara hazırlanan veya temel eksiklerini kapatmak isteyen 5-12. sınıf öğrencileri için.',
+    a: 'Okulda geride kalan, yazılıya hazırlanan ya da temelini sağlamlaştırmak isteyen 5-12. sınıf öğrencileri için.',
   },
   {
     q: 'Okul matematiği ile LGS/TYT-AYT aynı mı?',
-    a: 'Hayır. Okul matematiği müfredat ve yazılı odaklıdır. LGS ve TYT-AYT dersleri sınav formatı, soru tipi ve deneme takibiyle ayrı planlanır.',
+    a: 'Değil. Okul matematiğinde müfredat ve yazılı öne çıkar. LGS ve TYT-AYT’de sınav formatı, soru tipi ve deneme takibi ayrı planlanır.',
   },
   {
     q: 'Yazılı sınavlara hazırlık var mı?',
-    a: 'Evet. Okul takvimine göre konu tekrarı, örnek yazılı soruları ve eksik kapatma planı yapılır.',
+    a: 'Var. Okul takvimine göre konu tekrarı yapıyoruz, örnek yazılı soruları çözüyoruz, eksiği kapatıyoruz.',
   },
   {
     q: 'Okul matematiği online alınabilir mi?',
-    a: 'Evet. Adana’da yüz yüze veya Türkiye geneli online olarak planlanabilir.',
+    a: 'Alınabilir. Adana’da yüz yüze ya da Türkiye geneli online planlayabiliriz.',
   },
 ];
 
 export const pricingFaqs: Faq[] = [
   {
     q: 'Ücretler neden sitede yazmıyor?',
-    a: 'Her öğrencinin sınıfı, hedefi, ders sıklığı ve yüz yüze/online tercihi farklı. Bu yüzden tek bir fiyat yerine görüşmede netleşen bir paket sunuyorum.',
+    a: 'Her öğrencinin sınıfı, hedefi, haftada kaç ders alacağı ve online/yüz yüze tercihi farklı. Tek fiyat yazsam çoğu kişiye yanlış olur. O yüzden WhatsApp’tan durumu sorup net söylüyorum.',
   },
   {
     q: 'Ücreti neler etkiliyor?',
-    a: 'Sınıf düzeyi, LGS/TYT/AYT hedefi, haftalık ders sayısı, online/yüz yüze seçimi, ders süresi ve paket süresi ücreti etkiliyor.',
+    a: 'Sınıf düzeyi, LGS/TYT/AYT hedefi, haftalık ders sayısı, online/yüz yüze seçimi ve paket süresi. Bunlar netleşince fiyat da netleşiyor.',
   },
   {
     q: 'Paketlerde neler var?',
-    a: 'Dersler, seviye tespiti, kişiye özel plan, ödev takibi, WhatsApp ile süreç iletişimi ve aylık veli raporu paket kapsamında planlanıyor.',
+    a: 'Dersler, seviye ölçümü, kişiye göre plan, ödev takibi, WhatsApp ile iletişim ve aylık veli raporu.',
   },
   {
     q: 'Ödeme nasıl yapılıyor?',
-    a: 'Site üzerinden satış yok. Ödeme ve fatura koşulları ders başlamadan önce görüşmede netleştiriliyor.',
+    a: 'Siteden satış yok. Ödeme ve fatura koşullarını ders başlamadan önce konuşuyoruz.',
   },
   {
     q: 'İptal ve erteleme koşulları ne?',
-    a: 'Ders saatinden en az 24 saat önce yapılan iptallerde yeni ders planlanabiliyor. Ayrıntılı koşullar ders başlamadan önce yazılı olarak paylaşılıyor.',
+    a: 'Dersten en az 24 saat önce haber verirseniz yeni ders koyuyoruz. Ayrıntıları ders başlamadan yazılı olarak paylaşıyorum.',
   },
   {
     q: 'Ücretsiz deneme dersi var mı?',
-    a: 'Tam ders yerine kısa bir tanışma görüşmesi ve seviye tespiti yapıyoruz. Güncel uygulama ve koşullar WhatsApp’tan netleştiriliyor.',
+    a: 'Tam ders değil. Kısa bir tanışma ve seviye ölçümü yapıyorum; çocuğu görüp nasıl çalıştığını anlamak için. Güncel durumu WhatsApp’tan sorabilirsiniz.',
   },
 ];
 

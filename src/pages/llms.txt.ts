@@ -40,7 +40,7 @@ const body = `# ${site.brand}
 - Ücretler sitede yayınlanmaz; güncel bilgi WhatsApp üzerinden paylaşılır.
 - Site üzerinden ödeme veya satış yapılmaz.
 - Tam adres, güvenlik ve mahremiyet için randevu onayından sonra paylaşılır.
-- Başarı garantisi verilmez; düzenli takip ve ölçülebilir ilerleme hedeflenir.
+- Başarı garantisi verilmez; ilerleme düzenli ders, ödev takibi ve deneme analiziyle izlenir.
 `;
 
 export async function GET() {

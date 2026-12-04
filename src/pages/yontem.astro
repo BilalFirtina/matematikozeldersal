@@ -7,7 +7,7 @@ import { webpageSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
 
 const title = 'Ders Yöntemi | Seviye Tespiti, Plan ve Takip';
 const description =
-  "Matematik özel ders yöntemi: seviye tespiti, kişiye özel haftalık plan, ödev takibi ve aylık veli raporu. Adana'da yüz yüze veya online.";
+  "Matematik dersi nasıl işliyor: seviye tespiti, çocuğa göre haftalık plan, ödev takibi ve aylık veli raporu. Adana'da yüz yüze ya da online.";
 const path = '/yontem';
 
 const schemas = [
@@ -34,8 +34,8 @@ const schemas = [
       <p class="eyebrow">Yöntem</p>
       <h1>Ders Nasıl İşliyor?</h1>
       <p class="lead">
-        Her öğrenci aynı yerden başlamaz. Önce seviyeyi ölçüyor, sonra hedefe
-        göre bir plan kuruyor ve ilerlemeyi düzenli takip ediyoruz.
+        Her çocuk aynı yerden başlamıyor. Önce nerede durduğuna bakıyorum, sonra
+        hedefe göre planı çıkarıyorum. İlerlemeyi de düzenli takip ediyorum.
       </p>
       <div class="btn-group mt-3">
         <a class="btn btn-primary" href={waLink('Merhaba, ders yöntemi ve uygunluk hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener">
@@ -56,62 +56,61 @@ const schemas = [
         <div class="step">
           <h3>Tanışma</h3>
           <p>
-            Sınıf, hedef, okul takvimi ve beklentiler konuşulur. Yüz yüze mi
-            online mı daha uygun, birlikte karar verilir.
+            Sınıfı, hedefi, okul takvimini ve beklentiyi konuşuyoruz. Yüz yüze mi
+            online mı daha iyi olur, burada karar veriyoruz.
           </p>
         </div>
         <div class="step">
           <h3>Seviye tespiti</h3>
           <p>
-            Kısa bir test ve soru-cevap ile güçlü ve eksik konular belirlenir.
-            Öğrencinin çalışma alışkanlığı da gözlenir.
+            Kısa bir çalışma yapıyorum. Güçlü ve eksik konuları ayırıyorum.
+            Çocuğun nasıl çalıştığına da bakıyorum.
           </p>
         </div>
         <div class="step">
           <h3>Kişiye özel plan</h3>
           <p>
-            Haftalık ders, ödev ve tekrar planı hazırlanır. Sınav tarihine göre
-            konu önceliği belirlenir.
+            Haftalık ders, ödev ve tekrar planını yazıyorum. Sınav tarihine göre
+            konu sırasını belirliyorum.
           </p>
         </div>
         <div class="step">
           <h3>Takip ve rapor</h3>
           <p>
-            Her dersin özeti paylaşılır; ödevler kontrol edilir. Aylık veli
-            raporuyla gelişim özetlenir.
+            Her dersin özetini gönderiyorum, ödevi kontrol ediyorum. Ayda bir
+            veli raporu hazırlıyorum.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container two-col">
       <div class="prose">
         <h2>Bir ders saatinde ne oluyor?</h2>
         <ol>
-          <li>Önceki dersin ödevi ve takılan sorular konuşulur.</li>
-          <li>Kısa konu tekrarı yapılır.</li>
-          <li>Yeni konu anlatılır; örnek sorular birlikte çözülür.</li>
-          <li>Öğrenci kendi başına soru çözer; çözümünü anlatır.</li>
-          <li>Ders sonunda özet ve ödev planı paylaşılır.</li>
+          <li>Önce geçen dersin ödevine ve takıldığı sorulara bakıyoruz.</li>
+          <li>Kısa bir konu tekrarı yapıyoruz.</li>
+          <li>Yeni konuyu anlatıyorum; örnekleri birlikte çözüyoruz.</li>
+          <li>Sonra o kendi başına çözüyor ve bana anlatıyor.</li>
+          <li>Dersin sonunda özeti ve ödevi yazıyorum.</li>
         </ol>
         <h2>Ders dışında ne oluyor?</h2>
         <p>
-          Ödevler bir sonraki derste kontrol edilir. Öğrenci takıldığı soruları
-          WhatsApp üzerinden paylaşabilir; dönüş saatleri başlangıçta
-          netleştirilir. Her ay işlenen konular, ödev durumu ve deneme sonuçları
-          kısa bir raporla veliye iletilir.
+          Ödevi bir sonraki derste kontrol ediyorum. Takıldığı soruyu
+          WhatsApp'tan atabilir; ne zaman döneceğimi başta söylüyorum. Ayda bir
+          de kısa rapor: konular, ödev durumu, deneme sonuçları.
         </p>
         <h2>Neler beklenmeli?</h2>
         <p>
-          Dersler 60 dakika ve birebir. Yüz yüze derslerde öğrencinin evi veya
-          Seyhan/Tellidere çevresindeki ders alanı kullanılır. Online derslerde
-          Google Meet veya Zoom, ekran paylaşımı ve dijital not kullanılır.
+          Dersler 60 dakika ve birebir. Yüz yüze dersler evde ya da
+          Seyhan/Tellidere çevresindeki ders yerinde. Online dersler Google Meet
+          ya da Zoom'dan; ekranı paylaşıyorum, dijital not tutuyorum.
         </p>
         <p>
-          Başarı garantisi verilmez; düzenli katılım, ödev takibi ve veli
-          iletişimi sürecin temelidir.
+          Başarı garantisi vermiyorum. Düzenli gelmek, ödevi yapmak ve veliyle
+          açık konuşmak işin temeli.
         </p>
       </div>
       <aside class="card">
@@ -124,7 +123,7 @@ const schemas = [
           <li>Bir sonraki ayın hedefleri</li>
         </ul>
         <p class="form-note">
-          Rapor örneği, öğrenci bilgileri gizlenerek paylaşılabilir.
+          İsterseniz örnek raporu, çocuğun bilgilerini kapatıp gösterebilirim.
         </p>
         <a class="btn btn-secondary btn-sm" href="/sss">Sıkça sorulanlar</a>
       </aside>
@@ -141,16 +140,16 @@ const schemas = [
         <article class="card">
           <h3>Yüz yüze</h3>
           <p class="muted">
-            Adana'da Seyhan, Çukurova, Yüreğir veya Sarıçam'da. Öğrencinin evi
-            ya da Seyhan/Tellidere çevresindeki ders alanı.
+            Adana'da Seyhan, Çukurova, Yüreğir ya da Sarıçam'da. Öğrencinin evi
+            ya da Tellidere çevresindeki ders yeri.
           </p>
           <a class="program-link" href="/adana-matematik-ozel-ders">Adana sayfası →</a>
         </article>
         <article class="card">
           <h3>Online</h3>
           <p class="muted">
-            Türkiye'nin her yerinden. Google Meet veya Zoom, 60 dakika, ekran
-            paylaşımı ve düzenli ödev takibi.
+            Türkiye'nin her yerinden. Google Meet ya da Zoom, 60 dakika, ekran
+            paylaşımı ve ödev takibi.
           </p>
           <a class="program-link" href="/online-matematik-ozel-ders">Online sayfası →</a>
         </article>
@@ -167,8 +166,8 @@ const schemas = [
   </section>
 
   <CtaBand
-    title="Yöntemi konuşalım, planı birlikte kuralım."
-    text="Sınıf ve hedefinizi yazın; seviye tespiti ve ders planı için ilk adımı atalım."
+    title="Yöntemi konuşalım, planı çıkaralım."
+    text="Sınıfı ve hedefi yazın. Seviye tespiti için ilk adımı konuşalım."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

@@ -12,11 +12,11 @@ export const programs: Program[] = [
     title: 'LGS Matematik',
     eyebrow: '8. sınıf',
     summary:
-      'Yeni nesil soru mantığı, konu eksik haritası ve deneme takibiyle LGS matematiğinde planlı ilerleme.',
+      '8. sınıfta önce konu eksiğini kapatıyoruz. Sonra yeni nesil soruya nereden bakacağını, denemede yanlışını nasıl ayıracağını öğreniyoruz.',
     bullets: [
-      'Seviye tespiti ve eksik konu haritası',
-      'Yeni nesil soru çözme rutini',
-      'Deneme analizi ve hedef net takibi',
+      'Önce seviye ölçümü, sonra eksik konu listesi',
+      'Yeni nesil soruda okuma ve modelleme alışkanlığı',
+      'Deneme sonrası yanlışları konuya göre ayırma',
     ],
   },
   {
@@ -24,11 +24,11 @@ export const programs: Program[] = [
     title: 'TYT Matematik',
     eyebrow: '9-12. sınıf ve mezun',
     summary:
-      'Temel eksikleri kapatıp soru tipi, hız ve zaman yönetimini birlikte geliştiren TYT programı.',
+      'Temelde açık kalan yer varken hız çalışmak boşa gidiyor. Önce eksiği kapatıyoruz, sonra soru tipini tanıyor ve süre tutuyoruz.',
     bullets: [
-      'Temel matematik eksiklerini kapatma',
-      'Soru tipi ve pratik çözüm stratejisi',
-      'Haftalık plan ve deneme takibi',
+      'İşlem ve konu eksiklerini sıraya koyma',
+      'Soru tipini tanıma, kısa yolu görme',
+      'Süre tutarak deneme, ardından analiz',
     ],
   },
   {
@@ -36,11 +36,11 @@ export const programs: Program[] = [
     title: 'AYT Matematik',
     eyebrow: '11-12. sınıf ve mezun',
     summary:
-      'İleri konular, uzun soru çözümü ve hedef bölüme göre planlanan AYT matematik hazırlığı.',
+      'AYT’de uzun soru göz korkutur. Soruyu parçalara ayırmayı, veriyi not almayı ve sonucu geri kontrol etmeyi alışkanlık haline getiriyoruz.',
     bullets: [
-      'İleri konularda kavramsal derinlik',
-      'Uzun ve çok adımlı soru stratejisi',
-      'Hedef bölüme göre konu önceliği',
+      'Konuyu ezber değil, mantığıyla kurma',
+      'Uzun soruda veriyi ayırma ve plan yapma',
+      'Hedef bölüme göre konu sırası',
     ],
   },
   {
@@ -48,11 +48,11 @@ export const programs: Program[] = [
     title: 'Okul Matematiği',
     eyebrow: '5-12. sınıf',
     summary:
-      'Okul müfredatına paralel, yazılı sınavlara ve temel eksik kapatmaya odaklanan birebir destek.',
+      'Okulda konu işlenirken geride kalmışsa bir sonraki yazılıya yetişmek zorlaşıyor. Müfredatı takip edip açığı hemen kapatıyorum.',
     bullets: [
-      'Okul takvimine uygun plan',
-      'Yazılı sınav hazırlığı',
-      'Temel eksikleri kapatma',
+      'Okul takvimine göre ders planı',
+      'Yazılı öncesi konu tekrarı ve örnek soru',
+      'Temeldeki açıkları kapatma',
     ],
   },
   {
@@ -60,11 +60,11 @@ export const programs: Program[] = [
     title: 'Online Matematik',
     eyebrow: 'Türkiye geneli',
     summary:
-      'Google Meet veya Zoom üzerinden 60 dakikalık birebir ders; ekran paylaşımı ve düzenli takip.',
+      'Ekranın önünde de ders olur; yeter ki öğrenci soru çözsün, ben de nerede takıldığını göreyim. 60 dakika, birebir, ekran paylaşımlı.',
     bullets: [
       'Türkiye’nin her yerinden birebir ders',
-      '60 dakika, ekran paylaşımı ve soru çözümü',
-      'WhatsApp ile ödev ve süreç takibi',
+      'Ekran paylaşımı, dijital not, soru çözümü',
+      'WhatsApp’tan ödev ve ders takibi',
     ],
   },
   {
@@ -72,10 +72,10 @@ export const programs: Program[] = [
     title: 'Sınav Koçluğu',
     eyebrow: 'LGS ve YKS',
     summary:
-      'Haftalık plan, deneme analizi, motivasyon ve veli iletişimini birlikte yürüten takip programı.',
+      'Ders saati tek başına yetmiyor; çalışma düzeni de gerekiyor. Haftalık planı kuruyor, deneme sonrası bakıyor, veliye haber veriyorum.',
     bullets: [
       'Haftalık çalışma planı',
-      'Deneme sonrası analiz',
+      'Deneme sonrası yanlış analizi',
       'Veli ile düzenli iletişim',
     ],
   },

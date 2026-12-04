@@ -40,6 +40,16 @@ const schemas = [
 
 const otherDistricts = districts.filter((item) => item.slug !== district.slug);
 
+function locative(name: string) {
+  const lower = name.toLocaleLowerCase('tr-TR');
+  const vowels = lower.match(/[aeıioöuü]/g) ?? [];
+  const lastVowel = vowels[vowels.length - 1] ?? 'a';
+  const back = 'aıou'.includes(lastVowel);
+  const lastChar = lower.slice(-1);
+  const hard = 'fstkçşhp'.includes(lastChar);
+  return `${name}'${hard ? 't' : 'd'}${back ? 'a' : 'e'}`;
+}
+
 const facts = [
   { label: 'İlçe', value: `${district.name}, Adana` },
   { label: 'Ders yeri', value: 'Öğrencinin evi veya Seyhan/Tellidere çevresi' },
@@ -86,14 +96,13 @@ const facts = [
           {district.focus.map((item) => <li>{item}</li>)}
         </ul>
         <p>
-          Ders planı; okul takvimi, sınav tarihi ve öğrencinin mevcut seviyesine
-          göre kuruluyor. İlk adımda kısa bir seviye tespiti yapılıyor.
+          Planı okul takvimine, sınav tarihine ve çocuğun mevcut seviyesine göre
+          kuruyorum. İlk derste kısa bir seviye çalışması yapıyoruz.
         </p>
         <h2>Online alternatif</h2>
         <p>
-          {district.name}'da yüz yüze plan uymuyorsa Google Meet veya Zoom
-          üzerinden online ders alabilirsiniz. Online derslerde de aynı plan ve
-          takip sistemi kullanılıyor.
+          {district.name}'da yüz yüze uymuyorsa Google Meet ya da Zoom üzerinden
+          ders yapabiliriz. Online derste de aynı planı ve takibi kullanıyorum.
         </p>
       </div>
       <aside id="ders-yeri">
@@ -103,8 +112,8 @@ const facts = [
             {district.logistics.map((item) => <li>{item}</li>)}
           </ul>
           <p class="form-note">
-            Tam adres, güvenlik ve mahremiyet için randevu onayından sonra
-            paylaşılır.
+            Tam adresi güvenlik için sitede yazmıyorum; randevu netleşince
+            veriyorum.
           </p>
           <a class="btn btn-secondary btn-sm" href="/ders-kosullari">Ders koşulları</a>
         </div>
@@ -114,36 +123,37 @@ const facts = [
             {district.neighborhoods.map((item) => <li>{item}</li>)}
           </ul>
           <p class="form-note">
-            Ulaşım süresi ve ders saati görüşmede netleştirilir.
+            Yol süresini ve ders saatini görüşürken netleştiriyoruz.
           </p>
         </div>
       </aside>
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Süreç</p>
-        <h2>{district.name}'da ders nasıl başlıyor?</h2>
+        <p class="eyebrow">İlk üç adım</p>
+        <h2>{locative(district.name)} ders nasıl başlıyor?</h2>
       </div>
       <div class="steps">
         <div class="step">
           <h3>Tanışma</h3>
           <p>
-            Sınıf, hedef, okul takvimi ve uygun ders saati konuşulur.
+            Sınıfı, hedefi, okulun yoğunluğunu ve uygun saatleri konuşuyoruz.
           </p>
         </div>
         <div class="step">
           <h3>Seviye tespiti</h3>
           <p>
-            Kısa bir test ve soru-cevapla eksik konular belirlenir.
+            Kısa bir çalışmayla güçlü ve eksik konuları ayırıyorum.
           </p>
         </div>
         <div class="step">
           <h3>Plan ve takip</h3>
           <p>
-            Haftalık ders ve ödev planı başlar; veliyle düzenli iletişim kurulur.
+            Haftalık ders ve ödev planı başlıyor. Her dersin özetini yazıyor,
+            veliye düzenli haber veriyorum.
           </p>
         </div>
       </div>
@@ -154,21 +164,21 @@ const facts = [
     <div class="container two-col">
       <div>
         <p class="eyebrow">Güven</p>
-        <h2>{district.name}'da veli iletişimi</h2>
+        <h2>{locative(district.name)} veli iletişimi</h2>
         <p class="lead">
-          Ders sonrası kısa özet, haftalık ödev planı ve aylık veli raporu.
-          Öğrencinin gelişimi görünür olduğunda süreç daha sağlıklı ilerliyor.
+          Ders sonrası kısa bir özet, haftalık ödev planı ve ayda bir veli
+          raporu. Çocuğun ne çalıştığını ve nerede zorlandığını görüyorsunuz.
         </p>
         <p>
-          Google İşletme Profili'ndeki gerçek yorumları inceleyebilir; aklınıza
-          takılanları doğrudan WhatsApp'tan sorabilirsiniz.
+          Google İşletme Profili'ndeki yorumları okuyabilir, aklınıza takılanı
+          doğrudan WhatsApp'tan sorabilirsiniz.
         </p>
       </div>
       <ReviewLink />
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Sıkça sorulanlar</p>
@@ -190,8 +200,8 @@ const facts = [
   </section>
 
   <CtaBand
-    title={`${district.name}'da yüz yüze ders için uygunluğu sorun.`}
-    text="Mahalle, sınıf ve hedefinizi yazın; ulaşım ve ders saatini birlikte netleştirelim."
+    title={`${locative(district.name)} yüz yüze ders için uygunluğu sorun.`}
+    text="Mahalleyi, sınıfı ve hedefi yazın. Yola ve uygun saate bakıp size döneyim."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

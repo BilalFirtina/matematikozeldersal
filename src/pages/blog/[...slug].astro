@@ -58,26 +58,27 @@ const related = (await getCollection('blog', ({ data }) => !data.draft))
 
 <BaseLayout title={title} description={description} canonical={path} schemas={schemas}>
   <article>
-    <header class="article-header container">
-      <Breadcrumbs
-        items={[
-          { name: 'Blog', path: '/blog' },
-          { name: post.data.title, path },
-        ]}
-      />
-      <div class="post-meta">
-        <span class="tag">{post.data.category}</span>
-        <span>{date}</span>
-        <span>·</span>
-        <span>{post.data.readingTime}</span>
-      </div>
-      <h1>{post.data.title}</h1>
-      <p class="lead">{post.data.description}</p>
-      <div class="author-meta post-meta mt-2">
-        <span>Yazar: {site.teacher}</span>
-        {updated && <span>· Güncelleme: {updated}</span>}
-      </div>
-    </header>
+    <div class="container">
+      <header class="article-header">
+        <Breadcrumbs
+          items={[
+            { name: 'Blog', path: '/blog' },
+            { name: post.data.title, path },
+          ]}
+        />
+        <div class="post-meta">
+          <span class="tag">{post.data.category}</span>
+          <span>{date}</span>
+          <span>{post.data.readingTime}</span>
+        </div>
+        <h1>{post.data.title}</h1>
+        <p class="lead">{post.data.description}</p>
+        <div class="author-meta post-meta mt-2">
+          <span>Yazar: {site.teacher}</span>
+          {updated && <span>Son güncelleme: {updated}</span>}
+        </div>
+      </header>
+    </div>
 
     <div class="container">
       <div class="prose">
@@ -85,7 +86,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft))
       </div>
 
       <div class="author-box">
-        <span class="brand-mark" aria-hidden="true">AM</span>
+        <img src={site.photo} alt={site.photoAlt} width="56" height="56" loading="lazy" />
         <div>
           <strong>{site.teacher}</strong>
           <p>
@@ -98,7 +99,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft))
   </article>
 
   {related.length > 0 && (
-    <section class="section" style="background: var(--surface-2);">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Devamı</p>

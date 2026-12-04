@@ -81,11 +81,11 @@ Yeni yazı otomatik olarak `/blog` sayfasında ve RSS'te görünür.
 
 ### Fotoğraf ekleme
 
-1. Fotoğrafı `public/images/` içine koyun (tercihen kare portre, 800×800 px, WebP/JPG).
-2. `src/data/site.ts` içinde `photo: '/images/dosya.jpg'` yapın.
-3. Ana sayfa ve Hakkımda sayfasındaki monogram otomatik olarak fotoğrafa döner.
+1. Fotoğrafı `public/images/` içine koyun (tercihen dikey portre, 1086×1448 px, WebP/JPG).
+2. `src/data/site.ts` içinde `photo: '/images/dilber-ogretmen-portre.jpg'` ayarını kullanın.
+3. Ana sayfa, Hakkımda ve blog yazar kutusu aynı fotoğrafı kullanır.
 
-Fotoğraf yoksa tasarım monogramla çalışır. Stok fotoğraf kullanmayın; gerçek fotoğraf güven için daha iyidir.
+Kare fotoğraf için `public/images/dilber-ogretmen.jpg` alternatif olarak durur. Stok fotoğraf kullanmayın; gerçek fotoğraf güven için daha iyidir.
 
 ## Cloudflare Pages yayını
 

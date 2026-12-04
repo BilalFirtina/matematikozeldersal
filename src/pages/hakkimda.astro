@@ -8,7 +8,7 @@ import { webpageSchema, breadcrumbSchema } from '../lib/schema';
 
 const title = 'Dilber Öğretmen | Adana Matematik Özel Ders';
 const description =
-  "Dilber Öğretmen: matematik bölümü mezunu, 10 yıllık deneyim. Adana'da yüz yüze, Türkiye geneli online LGS, TYT-AYT ve okul matematiği özel dersi.";
+  "Dilber Öğretmen: matematik bölümü mezunu, 10 yıldır ders veriyor. Adana'da yüz yüze, Türkiye geneli online LGS, TYT-AYT ve 5-12. sınıf matematiği.";
 const path = '/hakkimda';
 
 const schemas = [
@@ -27,7 +27,7 @@ const schemas = [
       <p class="eyebrow">Hakkımda</p>
       <h1>Dilber Öğretmen Kimdir?</h1>
       <p class="lead">
-        Matematik bölümü mezunu, 10 yıllık deneyimle LGS, TYT-AYT ve 5-12. sınıf
+        Matematik bölümü mezunuyum. 10 yıldır LGS, TYT-AYT ve 5-12. sınıf
         öğrencileriyle çalışıyorum. Adana'da yüz yüze, Türkiye genelinde online
         ders veriyorum.
       </p>
@@ -39,41 +39,40 @@ const schemas = [
       <div class="prose">
         <h2>Kısa özet</h2>
         <p>
-          Matematik bölümü mezunuyum. 10 yıldır ilkokul, ortaokul ve lise
-          düzeyinde matematik dersi veriyorum. LGS, TYT ve AYT hazırlığında
-          birebir ders; ayrıca sınav koçluğu ve çalışma planı desteği sunuyorum.
+          Matematik bölümünü bitirdim. 10 yıldır ortaokul ve lise düzeyinde
+          matematik dersi veriyorum. LGS, TYT ve AYT hazırlığında birebir ders
+          yapıyorum; ayrıca sınav koçluğu ve çalışma planı desteği veriyorum.
         </p>
         <p>
-          Derslerde yalnızca konu anlatmıyorum; öğrencinin nerede takıldığını
-          görmek, çalışma düzenini kurmak ve sınavda kullanabileceği bir soru
-          çözme rutini kazandırmak istiyorum. Bu yüzden ilk adım her zaman
-          seviye tespiti.
+          Derste sadece konu anlatmıyorum. Çocuğun tahtada nerede durduğuna,
+          hangi adımı atladığına bakıyorum. Aynı konu iki öğrencide iki ayrı
+          yerden kopabiliyor. İlk işim onu görmek.
         </p>
         <h2>Nasıl çalışıyorum?</h2>
         <ul>
-          <li>Önce hedefi ve mevcut seviyeyi netleştiriyorum.</li>
-          <li>Eksik konuları öncelik sırasına koyuyorum.</li>
-          <li>Haftalık ders ve ödev planı hazırlıyorum.</li>
-          <li>Her dersin sonunda kısa özet paylaşıyorum.</li>
-          <li>Aylık veli raporuyla gelişimi görünür kılıyorum.</li>
+          <li>İlk görüşmede hedefi ve çocuğun nerede durduğunu konuşuyoruz.</li>
+          <li>Eksik konuları kolaydan zora doğru sıraya koyuyorum.</li>
+          <li>Haftalık ders ve ödev planını yazıyorum.</li>
+          <li>Her dersin sonunda işlediğimiz konuyu ve ödevi yazıyorum.</li>
+          <li>Ayda bir kısa veli raporu hazırlıyorum.</li>
         </ul>
         <h2>Neden yüz yüze + online?</h2>
         <p>
-          Adana'da yüz yüze ders, öğrencinin doğrudan geri bildirim almasını
-          kolaylaştırıyor. Online ders ise Adana dışındaki öğrencilere ve yoğun
-          programı olan ailelere esneklik sağlıyor. İki formatta da aynı plan ve
-          takip sistemi kullanılıyor.
+          Yüz yüze derste çocuğun kalemi nasıl tuttuğunu, nerede durakladığını
+          görüyorum; hemen müdahale etmek kolay oluyor. Online ders ise Adana
+          dışındaki öğrencilere ve günü yoğun geçen ailelere iyi geliyor.
+          İkisinde de aynı planı ve takibi kullanıyorum.
         </p>
         <h2>Güven ve sınırlar</h2>
         <p>
-          Derslerde abartılı başarı garantisi vermiyorum. Her öğrencinin başlangıç
-          seviyesi, çalışma düzeni ve sınav performansı farklı. Bunun yerine
-          düzenli takip, gerçekçi hedef ve şeffaf iletişim sunuyorum.
+          Abartılı başarı garantisi vermiyorum. Her çocuğun başladığı yer,
+          çalışma düzeni ve sınav günü farklı. Ben düzenli takip ederim, eksiği
+          söylerim, veliyle açık konuşurum. Gerisini çalışarak görürüz.
         </p>
         <p>
-          Yüz yüze derslerde tam adres, güvenlik ve mahremiyet için randevu
-          onayından sonra paylaşılıyor. Öğrencinin evinde derste velinin
-          bulunmasını önemsiyorum.
+          Yüz yüze derslerde tam adresi güvenlik için sitede yazmıyorum;
+          randevu netleşince paylaşıyorum. Eve gittiğimde velinin evde olmasını
+          istiyorum.
         </p>
         <h2>Kimlerle çalışıyorum?</h2>
         <ul>
@@ -84,46 +83,44 @@ const schemas = [
           <li>Sınav koçluğu arayan öğrenciler ve veliler</li>
         </ul>
       </div>
-      <aside>
-        <div class="graph-paper" style="padding: 26px; min-height: 320px; display: flex; flex-direction: column; justify-content: space-between;">
-          {site.photo ? (
-            <img class="avatar" src={site.photo} alt={site.photoAlt} width="118" height="118" />
-          ) : (
-            <div class="monogram" aria-hidden="true">DÖ</div>
-          )}
-          <div>
-            <p class="eyebrow">Ders yaklaşımı</p>
-            <p style="font-family: var(--font-serif); font-size: 1.35rem; line-height: 1.3; margin: 0 0 8px;">
-              “Önce seviyeyi gör, sonra planı kur. İlerleme görünür olsun.”
-            </p>
-            <p class="muted" style="margin: 0; font-size: 0.88rem;">
-              Birebir ders, haftalık takip ve aylık veli raporu.
-            </p>
-          </div>
-        </div>
-        <div class="card mt-2">
-          <h3>Kısa bilgiler</h3>
-          <ul>
-            <li>Matematik bölümü mezunu</li>
-            <li>10 yıl ders deneyimi</li>
-            <li>LGS, TYT-AYT, 5-12. sınıf</li>
-            <li>Adana'da yüz yüze, online Türkiye geneli</li>
-            <li>Birebir 60 dakika</li>
-          </ul>
-        </div>
+      <aside class="profile-aside">
+        {site.photo && (
+          <figure class="profile-photo">
+            <img
+              src={site.photo}
+              alt={site.photoAlt}
+              width="1086"
+              height="1448"
+              loading="lazy"
+            />
+            <figcaption>Dilber Öğretmen · Adana</figcaption>
+          </figure>
+        )}
+
+        <blockquote class="pull-quote">
+          “Önce çocuğun nerede takıldığını görürüm. Plan ondan sonra gelir.”
+          <cite>Dilber Öğretmen</cite>
+        </blockquote>
+
+        <ul class="fact-list">
+          <li>Matematik bölümü mezunu</li>
+          <li>10 yıl ders deneyimi</li>
+          <li>LGS, TYT-AYT, 5-12. sınıf</li>
+          <li>Adana'da yüz yüze, online Türkiye geneli</li>
+          <li>Birebir 60 dakika</li>
+        </ul>
       </aside>
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container two-col">
       <div>
         <p class="eyebrow">Güven</p>
         <h2>Veliler ne diyor?</h2>
         <p class="lead">
-          Gerçek veli ve öğrenci yorumları Google İşletme Profili'nde
-          yayınlanıyor. Sitede yorum uydurmuyor, olduğu gibi Google'a
-          yönlendiriyoruz.
+          Yorumları ben yazmıyorum. Veliler ve öğrenciler Google İşletme
+          Profili'nde yorum bırakıyor; ben de olduğu gibi oraya yönlendiriyorum.
         </p>
         <a class="btn btn-primary" href="/yorumlar">Yorumlar sayfası</a>
       </div>
@@ -133,7 +130,7 @@ const schemas = [
 
   <CtaBand
     title="Tanışmak ve hedefi konuşmak için yazın."
-    text="Sınıf, hedef ve uygun ders saatini paylaşın; yüz yüze veya online seçeneği birlikte netleştirelim."
+    text="Sınıfı, hedefi ve uygun saatleri yazın. Yüz yüze mi online mı olacağını konuşup planı çıkaralım."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

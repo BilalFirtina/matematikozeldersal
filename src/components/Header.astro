@@ -3,20 +3,39 @@ import { site, waLink } from '../data/site';
 
 const path = Astro.url.pathname;
 const isActive = (href: string) => path === href || path.startsWith(`${href}/`);
+const programsActive = site.programNav.some((item) => isActive(item.href));
 ---
 
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/">
-      <span class="brand-mark" aria-hidden="true">AM</span>
-      <span class="brand-text">
-        <span class="brand-name">Adana Matematik</span>
-        <span class="brand-sub">Matematik Özel Ders</span>
-      </span>
+      <span class="brand-name">Dilber Öğretmen</span>
+      <span class="brand-sub">Adana · Matematik</span>
     </a>
 
     <nav class="desktop-nav" aria-label="Ana menü">
-      {site.nav.map((item) => (
+      {site.nav.slice(0, 2).map((item) => (
+        <a
+          class="nav-link"
+          href={item.href}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      ))}
+
+      <details class="nav-dropdown">
+        <summary class:list={{ 'is-active': programsActive }}>Dersler</summary>
+        <div class="nav-dropdown-panel">
+          {site.programNav.map((item) => (
+            <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+              {item.label}
+            </a>
+          ))}
+        </div>
+      </details>
+
+      {site.nav.slice(2).map((item) => (
         <a
           class="nav-link"
           href={item.href}
@@ -34,9 +53,21 @@ const isActive = (href: string) => path === href || path.startsWith(`${href}/`);
       </a>
 
       <details class="mobile-menu menu-toggle">
-        <summary aria-label="Menüyü aç">Menü</summary>
+        <summary aria-label="Menü">
+          <span class="menu-label-open">Menü</span>
+          <span class="menu-label-close">Kapat</span>
+        </summary>
         <div class="mobile-menu-panel">
           {site.nav.map((item) => (
+            <a
+              href={item.href}
+              aria-current={isActive(item.href) ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          ))}
+          <p class="mobile-menu-title">Dersler</p>
+          {site.programNav.map((item) => (
             <a
               href={item.href}
               aria-current={isActive(item.href) ? 'page' : undefined}
@@ -58,7 +89,7 @@ const isActive = (href: string) => path === href || path.startsWith(`${href}/`);
 
 <script>
   document.addEventListener('click', (event) => {
-    document.querySelectorAll('details.mobile-menu[open]').forEach((details) => {
+    document.querySelectorAll('details.mobile-menu[open], details.nav-dropdown[open]').forEach((details) => {
       if (details instanceof HTMLDetailsElement && !details.contains(event.target)) {
         details.removeAttribute('open');
       }

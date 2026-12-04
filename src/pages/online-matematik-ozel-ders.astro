@@ -11,7 +11,7 @@ import { webpageSchema, courseSchema, faqSchema, breadcrumbSchema } from '../lib
 
 const title = 'Online Matematik Özel Ders | Türkiye Geneli | Dilber Öğretmen';
 const description =
-  "Türkiye geneli online birebir matematik özel dersi. LGS, TYT-AYT ve 5-12. sınıf; Google Meet veya Zoom üzerinden 60 dakika. Dilber Öğretmen, 10 yıl deneyim.";
+  "Türkiye geneli online birebir matematik dersi. LGS, TYT-AYT ve 5-12. sınıf; Google Meet ya da Zoom'dan 60 dakika. 10 yıldır matematik öğretiyorum.";
 const path = '/online-matematik-ozel-ders';
 
 const schemas = [
@@ -48,8 +48,9 @@ const facts = [
       <p class="eyebrow">Türkiye geneli · Online</p>
       <h1>Online Matematik Özel Ders</h1>
       <p class="lead">
-        Nerede yaşarsanız yaşayın; birebir, planlı ve takip edilen online
-        matematik dersi. Google Meet veya Zoom üzerinden 60 dakika.
+        Nerede yaşarsanız yaşayın, ekran başında birebir ders yapıyoruz.
+        Google Meet ya da Zoom, 60 dakika. Derste çocuk soru çözüyor; ben
+        nerede takıldığını görüyorum.
       </p>
       <div class="btn-group mt-3">
         <a class="btn btn-primary" href={waLink('Merhaba, online matematik özel ders hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener">
@@ -71,16 +72,14 @@ const facts = [
       <div class="prose">
         <h2>Online ders nasıl işliyor?</h2>
         <p>
-          Dersler Google Meet veya Zoom üzerinden yapılıyor. Öğretmen ekranını
-          paylaşarak konu anlatıyor; öğrenci kendi defterine yazıyor ve soruları
-          birlikte çözüyoruz. Dersin sonunda kısa bir özet ve ödev planı
-          paylaşılıyor.
+          Derste ekranımı paylaşıp konuyu anlatıyorum. Çocuk kendi defterine
+          yazıyor, soruyu birlikte açıyoruz, o çözüyor. Dersin sonunda işlediğimiz
+          konuyu ve ödevi yazıyorum.
         </p>
         <p>
-          Online dersin verimli olması için kamera, mikrofon ve stabil internet
-          yeterli. İlk dersten önce kısa bir bağlantı testi yapıyoruz. Öğrencinin
-          ders sırasında kitap, defter ve soru bankasını yanında bulundurması
-          gerekiyor.
+          Kamera, mikrofon ve düzgün internet yeterli. İlk dersten önce
+          bağlantıyı test ediyoruz. Kitap, defter ve soru bankası yanında olsun;
+          ekrandan bakıp geçmek işe yaramıyor.
         </p>
         <h2>Hangi sınıf ve sınavlar?</h2>
         <ul>
@@ -92,38 +91,37 @@ const facts = [
         </ul>
         <h2>Online ders kimler için uygun?</h2>
         <p>
-          Adana dışında yaşayan, ulaşımda zorlanan veya yüz yüze uygun saat
-          bulamayan öğrenciler için online ders pratik bir seçenek. Öz disiplini
-          düşük öğrencilerde veli desteği ve düzenli ödev takibi daha da önemli
-          hale geliyor.
+          Adana dışında yaşayan, yola zaman ayırmak istemeyen ya da yüz yüze saat
+          bulamayanlar için pratik. Ama çocuk derste sadece izliyorsa verim
+          düşüyor. O yüzden veli desteği ve ödev takibi daha da önemli.
         </p>
       </div>
       <aside class="card">
         <h3>Teknik gereksinimler</h3>
         <ul>
-          <li>Kamera ve mikrofonu olan bilgisayar veya tablet</li>
-          <li>Stabil internet bağlantısı</li>
+          <li>Kamera ve mikrofonu olan bilgisayar ya da tablet</li>
+          <li>Düzgün internet bağlantısı</li>
           <li>Sessiz bir oda</li>
           <li>Defter, kalem, soru bankası ve ders materyali</li>
-          <li>Google Meet veya Zoom uygulaması</li>
+          <li>Google Meet ya da Zoom</li>
         </ul>
         <p class="form-note">
-          Ders öncesi bağlantı testi yapılır; teknik sorun ders saatini
-          tüketmez.
+          Dersten önce bağlantıyı test ediyoruz; teknik sorun ders saatinden
+          çalmasın.
         </p>
         <a class="btn btn-secondary btn-sm" href="/yontem">Ders yöntemi</a>
       </aside>
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Karşılaştırma</p>
         <h2>Online mu, yüz yüze mi?</h2>
         <p>
-          İkisi de aynı öğretmen ve aynı planla yürüyor. Seçim; yaşadığınız yer,
-          ulaşım, ders saati ve öğrencinin öğrenme tercihine göre yapılmalı.
+          İkisinde de aynı öğretmen, aynı plan. Seçim yaşadığınız yere, yola,
+          ders saatine ve çocuğun nasıl çalıştığına göre değişiyor.
         </p>
       </div>
       <div class="prose">
@@ -149,12 +147,12 @@ const facts = [
         <p class="eyebrow">Takip</p>
         <h2>Online dersin görünmeyen kısmı</h2>
         <p class="lead">
-          Ders 60 dakika; ancak ilerleme ders dışında da devam ediyor. Her dersin
-          sonunda ödev planı paylaşılıyor, bir sonraki derste kontrol ediliyor.
+          Ders 60 dakika ama iş dersle bitmiyor. Her dersin sonunda ödev
+          veriyorum, bir sonraki derste kontrol ediyorum.
         </p>
         <p>
-          Aylık veli raporunda işlenen konular, ödev durumu ve deneme sonuçları
-          özetleniyor. Böylece veli süreci uzaktan da takip edebiliyor.
+          Aylık raporda konuları, ödev durumunu ve deneme sonuçlarını
+          topluyorum. Veli uzaktan da olsa ne olduğunu görüyor.
         </p>
         <a class="btn btn-primary" href={waLink()} target="_blank" rel="noopener">
           Uygun saat sor
@@ -164,7 +162,7 @@ const facts = [
     </div>
   </section>
 
-  <section class="section" style="background: var(--surface-2);">
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Sıkça sorulanlar</p>
@@ -176,7 +174,7 @@ const facts = [
 
   <CtaBand
     title="Türkiye'nin her yerinden birebir matematik desteği."
-    text="Sınıf, hedef ve uygun ders saatini yazın; online ders planını birlikte kuralım."
+    text="Sınıfı, hedefi ve uygun saatleri yazın. Online planı çıkaralım."
     primaryLabel="WhatsApp'tan yaz"
   />
 </BaseLayout>

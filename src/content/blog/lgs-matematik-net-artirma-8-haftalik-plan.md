@@ -1,80 +1,82 @@
 ---
 title: "LGS Matematik Net Artırma: 8 Haftalık Plan"
-description: "LGS matematik netlerini artırmak için 8 haftalık, uygulanabilir bir çalışma planı: eksik konu haritası, yeni nesil soru rutini, deneme analizi ve veli takibi."
+description: "LGS matematikte neti artırmak için 8 haftalık plan: eksik konu listesi, yeni nesil soru rutini, deneme analizi ve veli takibi. Derste uyguladığım sırayla."
 pubDate: 2026-11-22
 category: "LGS"
 readingTime: "8 dk"
 draft: false
 ---
 
-LGS matematikte net artırmak, yalnızca daha fazla soru çözmekle değil; hangi konuda, hangi soru tipinde ve neden hata yaptığınızı görmekle başlar. 8 haftalık bir plan, hem eksik kapatmak hem de deneme performansını yükseltmek için yeterli bir çerçeve sunabilir.
+LGS matematikte net artırmak için daha fazla soru çözmek tek başına yetmiyor. Hangi konuda, hangi soru tipinde ve neden hata yaptığını görmek gerekiyor. Aşağıdaki 8 haftalık planı derslerde kullanıyorum. Süreler öğrenciye göre değişiyor ama sıra genelde aynı.
 
-Bu plan bir garanti değil; öğrencinin seviyesine göre uyarlanması gereken bir yol haritasıdır.
+Plan garanti değil. Çocuğun başladığı yer, okul yoğunluğu ve deneme takvimi planı değiştirir.
 
-## 1. Hafta: Seviye tespiti ve eksik haritası
+## 1. hafta: Nerede durduğunu gör
 
-İlk hafta yeni konuya yüklenmek yerine mevcut durumu netleştirin.
+İlk hafta yeni konuya yüklenmiyorum. Önce mevcut duruma bakıyorum.
 
-- Bir deneme veya karma test çözün.
-- Yanlışları konu, soru tipi ve dikkat hatası olarak ayırın.
-- “Hiç bilmiyorum”, “biliyorum ama yapamıyorum” ve “dikkatsizlik” başlıkları oluşturun.
-- Haftalık ders sayısını ve ödev kapasitesini belirleyin.
+- Bir deneme ya da karma test çözün.
+- Yanlışları konu, soru tipi ve dikkat hatası diye ayırın.
+- “Hiç bilmiyorum”, “biliyorum ama yapamıyorum”, “dikkatsizlik” başlıkları açın.
+- Haftada kaç ders yapılacağını ve ödev kapasitesini konuşun.
 
-Bu haftanın çıktısı: 8 haftalık konu öncelik listesi.
+Haftanın çıktısı: 8 haftalık konu öncelik listesi.
 
-## 2-3. Hafta: Temel eksikleri kapatma
+## 2-3. hafta: Temel eksikleri kapat
 
-LGS matematikte yeni nesil sorular, sağlam bir temel ister. Çarpanlar ve katlar, üslü ifadeler, kareköklü ifadeler, cebirsel ifadeler ve denklemler gibi başlıklarda eksik varsa önce bunları kapatın.
+Yeni nesil soru sağlam temel istiyor. Çarpanlar ve katlar, üslü ifadeler, kareköklü ifadeler, cebirsel ifadeler ve denklemlerde açık varsa önce orayı kapatıyoruz.
 
-Her gün 20-30 dakikalık kısa bir rutin belirleyin:
+Her gün 20-30 dakikalık kısa bir rutin yeter:
 
 - 10 işlem sorusu
 - 5 konu testi sorusu
 - 2 yeni nesil soru
 - Yanlışların çözümünü yazma
 
-## 4-5. Hafta: Yeni nesil soru mantığı
+Çok soru değil, düzenli soru. Her gün 30 dakika, haftada bir yapılan 3 saatlik maratondan daha çok işe yarıyor.
 
-Yeni nesil sorularda metni okumak, veriyi ayırmak ve model kurmak gerekir. Bu haftalarda her gün en az 2-3 yeni nesil soru çözün; süre tutun.
+## 4-5. hafta: Yeni nesil soruyu okumayı öğren
 
-Soru çözerken şu sırayı uygulayın:
+Yeni nesil soruda metni okumak, veriyi ayırmak ve model kurmak gerekiyor. Bu iki haftada her gün 2-3 soru çözüyoruz ve süre tutuyoruz.
+
+Sıra şu:
 
 1. Soru ne istiyor?
 2. Verilenler neler?
 3. Hangi matematiksel ilişki kurulabilir?
 4. İşlemden sonra cevap mantıklı mı?
 
-Süre tutmak önemli; ancak süre yüzünden soruyu okumadan geçmek doğru değil.
+Süre tutuyoruz ama soruyu okumadan geçmiyoruz. Hız, okumayı atlamak değil; okumayı kısaltmak.
 
-## 6. Hafta: Deneme ve analiz
+## 6. hafta: Deneme ve analiz
 
-Haftada bir deneme çözün. Denemeden sonra yalnızca nete bakmayın; şu analizi yapın:
+Haftada bir deneme. Denemeden sonra sadece nete bakmıyoruz:
 
 - Hangi konudan kaç yanlış var?
-- Yanlışlar bilgi eksikliği mi, dikkat hatası mı?
+- Yanlış bilgi eksiği mi, dikkat hatası mı?
 - Boş bırakılan soruların zorluk seviyesi ne?
 - Süre hangi bölümde yetmedi?
 
-Deneme analizi, bir sonraki haftanın planını belirlemeli. Yanlış yapılan konuya 2-3 gün içinde geri dönülmeli.
+Analiz bir sonraki haftanın planını değiştirmeli. Yanlış yapılan konuya 2-3 gün içinde dönüyoruz.
 
-## 7. Hafta: Hız ve strateji
+## 7. hafta: Hız ve sınav sırası
 
-Bu hafta, bildiğiniz konularda hız kazanmaya odaklanın. Kolay-orta-zor sıralaması yapın; sınavda hangi soruları önce çözeceğinizi belirleyin.
+Bu hafta bildiği konularda hız çalışıyoruz. Kolay-orta-zor sıralaması yapıyor, sınavda hangi soruya önce bakacağını konuşuyoruz.
 
-- Kolay soruları hızlı geçin.
-- Takıldığınız soruyu işaretleyip ilerleyin.
-- Son 10 dakikayı kontrol ve kodlama için ayırın.
+- Kolay soruları hızlı geç.
+- Takıldığın soruyu işaretleyip ilerle.
+- Son 10 dakikayı kontrol ve kodlamaya ayır.
 
-## 8. Hafta: Genel tekrar ve sınav ritmi
+## 8. hafta: Genel tekrar ve sınav ritmi
 
-Son hafta yeni konu eklemeyin. Kısa tekrarlar, yanlış defteri ve deneme analizleri üzerinden ilerleyin.
+Son hafta yeni konu yok. Kısa tekrarlar, yanlış defteri ve deneme analizleri üzerinden gidiyoruz.
 
-- Her gün 15-20 dakika formül/konu tekrarı.
-- 2 günde bir kısa deneme veya karma test.
-- Uyku ve ders saatini sınav saatine yaklaştırın.
-- Kaygıyı artıran yoğun tartışmalardan uzak durun.
+- Her gün 15-20 dakika konu tekrarı.
+- İki günde bir kısa deneme ya da karma test.
+- Uyku ve ders saatini sınav saatine yaklaştır.
+- Kaygıyı artıran tartışmalardan uzak dur.
 
-## 8 haftalık özet tablo
+## 8 haftalık özet
 
 | Hafta | Odak | Çıktı |
 |---|---|---|
@@ -85,11 +87,11 @@ Son hafta yeni konu eklemeyin. Kısa tekrarlar, yanlış defteri ve deneme anali
 | 7 | Hız ve strateji | Sınav sırası planı |
 | 8 | Genel tekrar | Sınav ritmi |
 
-## Veliye düşen görev
+## Veliye düşen
 
-- Öğrenciyi her denemede yargılamadan dinleyin.
-- Net yerine süreç hedefleri koyun: “Bu hafta 3 yeni nesil soru rutini” gibi.
-- Ders saatlerini ve uyku düzenini koruyun.
-- Öğretmenle kısa ve düzenli iletişim kurun.
+- Her denemeden sonra çocuğu yargılamadan dinleyin.
+- Net yerine haftalık hedef koyun: “Bu hafta her gün 2 yeni nesil soru” gibi.
+- Ders saatini ve uyku düzenini koruyun.
+- Öğretmenle kısa ve düzenli konuşun.
 
-LGS matematikte ilerleme, düzenli ve ölçülebilir çalışmayla gelir. Adana'da yüz yüze veya online LGS matematik desteği için [LGS matematik özel ders](/lgs-matematik-ozel-ders) sayfasına bakabilirsiniz.
+LGS'de ilerleme düzenli çalışmayla geliyor. Adana'da yüz yüze ya da online LGS desteği için [LGS matematik özel ders](/lgs-matematik-ozel-ders) sayfasına bakabilirsiniz.
