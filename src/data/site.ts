@@ -21,7 +21,7 @@ export const site = {
   onlinePlatforms: 'Google Meet veya Zoom',
   lessonDuration: '60 dakika',
   experience: '10 yıl',
-  hours: 'Randevu ile',
+  hours: 'Hafta içi 10:00–20:00 · Hafta sonu 10:00–18:00',
   priceNote:
     "Ücreti sitede yazmıyorum; sınıf, haftada kaç ders yapılacağı ve yüz yüze/online seçimi fiyatı değiştiriyor. WhatsApp'tan yazın, durumunuza göre net söyleyeyim.",
   // Genel bölge haritası: tam adres GBP'de gizlenene kadar profil linki burada kullanılmıyor.

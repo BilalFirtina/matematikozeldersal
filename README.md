@@ -145,7 +145,7 @@ Formda KVKK onayı zorunludur; honeypot alanı vardır.
 - [x] Gerçek fotoğraf(lar)ı `public/images/` içine ekle ve `site.photo`yu güncelle.
 - [x] Google yorumlarının doğrudan linkini `site.googleReviewsUrl`ye koy.
 - [x] `/yorum-yaz` yönlendirmesini ve QR kodu ekle.
-- [ ] Net çalışma saatlerini `site.hours`a yaz.
+- [x] Net çalışma saatlerini `site.hours`a yaz.
 - [ ] GBP'de ev adresini gizle, hizmet alanlarını 4 ilçe olarak ayarla.
 - [ ] Yandex kaydını sahiplen; olmuyorsa destek talebi aç.
 - [ ] İlk 6 blog yazısını tamamla (şu an 5 var).
