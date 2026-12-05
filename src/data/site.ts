@@ -24,8 +24,9 @@ export const site = {
   hours: 'Randevu ile',
   priceNote:
     "Ücreti sitede yazmıyorum; sınıf, haftada kaç ders yapılacağı ve yüz yüze/online seçimi fiyatı değiştiriyor. WhatsApp'tan yazın, durumunuza göre net söyleyeyim.",
+  // Genel bölge haritası: tam adres GBP'de gizlenene kadar profil linki burada kullanılmıyor.
   mapUrl:
-    'https://www.google.com/maps/place/?q=place_id:ChIJIX67SEWJKBUR-o-YBAS2qFk',
+    'https://www.google.com/maps/search/?api=1&query=Tellidere%2C%20Seyhan%2C%20Adana',
   googleBusinessUrl:
     'https://www.google.com/maps/place/?q=place_id:ChIJIX67SEWJKBUR-o-YBAS2qFk',
   googleReviewsUrl: 'https://g.page/r/CfqPmAQEtqhZEBM/review',
