@@ -1,15 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#faf7f0"/>
-  <text x="72" y="112" font-family="Georgia, serif" font-size="27" font-style="italic" fill="#a63a2b">Adana'da birebir matematik</text>
-  <text x="72" y="214" font-family="Georgia, serif" font-size="82" font-weight="500" letter-spacing="-2" fill="#191714">Dilber Öğretmen</text>
-  <text x="72" y="268" font-family="Arial, sans-serif" font-size="27" fill="#3d3831">Matematik özel ders · LGS, TYT-AYT, 5-12. sınıf</text>
-  <rect x="72" y="304" width="320" height="2" fill="#a63a2b"/>
-  <text x="72" y="362" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#191714">Yüz yüze:</text>
-  <text x="172" y="362" font-family="Arial, sans-serif" font-size="22" fill="#625c54">Seyhan, Çukurova, Yüreğir, Sarıçam</text>
-  <text x="72" y="398" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#191714">Online:</text>
-  <text x="150" y="398" font-family="Arial, sans-serif" font-size="22" fill="#625c54">Türkiye geneli · 60 dakika · birebir</text>
-  <text x="72" y="548" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#191714">0542 480 42 54</text>
-  <text x="72" y="582" font-family="Arial, sans-serif" font-size="21" fill="#625c54">matematikozeldersal.com</text>
-  <line x1="790" y1="0" x2="790" y2="630" stroke="#d8d0c2" stroke-width="1"/>
-  <text x="810" y="590" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#625c54">Dilber Öğretmen · Adana</text>
+  <defs>
+    <pattern id="grid" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" fill="#f3f5ef"/>
+      <path d="M0 0H140M0 28H140M0 56H140M0 84H140M0 112H140M0 0V140M28 0V140M56 0V140M84 0V140M112 0V140" stroke="#1e4fd7" stroke-opacity=".05" stroke-width="1"/>
+      <path d="M0 0H140M0 0V140" stroke="#1e4fd7" stroke-opacity=".11" stroke-width="1"/>
+    </pattern>
+    <clipPath id="photo">
+      <rect x="664" y="54" width="408" height="522" rx="24"/>
+    </clipPath>
+    <style>
+      .display { font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif; }
+      .body { font-family: Arial, Helvetica, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <rect x="64" y="54" width="58" height="58" rx="16" fill="#1e4fd7"/>
+  <text x="93" y="97" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#ffffff">D</text>
+  <circle cx="110" cy="100" r="5" fill="#ffd43b"/>
+  <text x="136" y="80" class="display" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#12212b">Dilber Öğretmen</text>
+  <text x="136" y="105" class="body" font-size="17" fill="#596771">Adana'da matematik</text>
+
+  <g transform="rotate(-1 72 162)">
+    <rect x="64" y="140" width="252" height="38" rx="7" fill="#ffd43b"/>
+    <text x="78" y="166" class="body" font-size="18" font-weight="700" fill="#12212b">Adana'da birebir matematik</text>
+  </g>
+
+  <text x="64" y="270" class="display" font-size="82" font-weight="700" letter-spacing="-3.6" fill="#12212b">Adana Matematik</text>
+  <text x="64" y="345" class="display" font-size="82" font-weight="700" letter-spacing="-3.6" fill="#12212b">Özel Ders</text>
+
+  <text x="64" y="410" class="body" font-size="23" fill="#344550">LGS, TYT-AYT ve 5-12. sınıf.</text>
+  <text x="64" y="442" class="body" font-size="23" fill="#344550">Yüz yüze ve online, birebir 60 dakika.</text>
+
+  <text x="64" y="570" class="body" font-size="21" font-weight="700" fill="#12212b">0542 480 42 54</text>
+  <text x="246" y="570" class="body" font-size="21" fill="#596771">matematikozeldersal.com</text>
+
+  <rect x="680" y="70" width="408" height="522" rx="26" fill="#1e4fd7"/>
+  <rect x="654" y="44" width="428" height="542" rx="28" fill="#ffffff"/>
+  <image href="images/dilber-ogretmen-portre.jpg" x="664" y="54" width="408" height="522" preserveAspectRatio="xMidYMin slice" clip-path="url(#photo)"/>
+
+  <rect x="680" y="498" width="168" height="58" rx="12" fill="#ffffff" stroke="#d2dce1"/>
+  <text x="696" y="522" class="display" font-size="17" font-weight="700" fill="#12212b">Dilber Öğretmen</text>
+  <text x="696" y="542" class="body" font-size="14" fill="#596771">Adana</text>
 </svg>

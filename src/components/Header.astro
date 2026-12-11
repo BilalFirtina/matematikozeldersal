@@ -9,8 +9,11 @@ const programsActive = site.programNav.some((item) => isActive(item.href));
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/">
-      <span class="brand-name">Dilber Öğretmen</span>
-      <span class="brand-sub">Adana · Matematik</span>
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-text">
+        <span class="brand-name">Dilber Öğretmen</span>
+        <span class="brand-sub">Adana'da matematik</span>
+      </span>
     </a>
 
     <nav class="desktop-nav" aria-label="Ana menü">
@@ -53,7 +56,7 @@ const programsActive = site.programNav.some((item) => isActive(item.href));
       </a>
 
       <details class="mobile-menu menu-toggle">
-        <summary aria-label="Menü">
+        <summary>
           <span class="menu-label-open">Menü</span>
           <span class="menu-label-close">Kapat</span>
         </summary>
