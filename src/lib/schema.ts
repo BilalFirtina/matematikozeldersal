@@ -118,6 +118,7 @@ export function serviceSchema(options: {
   path: string;
   serviceType?: string;
   area?: 'local' | 'online' | 'both';
+  id?: string;
 }) {
   const area =
     options.area === 'online'
@@ -128,7 +129,7 @@ export function serviceSchema(options: {
 
   return {
     '@type': 'Service',
-    '@id': `${site.url}${options.path}#service`,
+    '@id': options.id ?? `${site.url}${options.path}#service`,
     name: options.name,
     description: options.description,
     serviceType: options.serviceType ?? options.name,
