@@ -40,6 +40,7 @@ export function organizationSchema() {
     telephone: site.phoneDisplay,
     email: site.email,
     image: imageUrl,
+    logo: absoluteUrl(site.logo),
     address: {
       '@type': 'PostalAddress',
       addressLocality: site.address.locality,

@@ -150,7 +150,7 @@ Formda KVKK onayı zorunludur; honeypot alanı vardır.
 - [ ] Yandex kaydını sahiplen; olmuyorsa destek talebi aç.
 - [ ] İlk 6 blog yazısını tamamla (şu an 5 var).
 - [ ] KVKK/gizlilik/çerez/ders koşullarını hukuk danışmanına kontrol ettir.
-- [ ] `public/og-default.png` görselini marka fotoğrafıyla güncelle (isteğe bağlı).
+- [x] Sosyal paylaşım görselini marka görseliyle güncelle (`public/og-matematik.jpg`).
 
 ## İçerik kuralları
 
