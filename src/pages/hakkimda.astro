@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ReviewLink from '../components/ReviewLink.astro';
 import { site, waLink } from '../data/site';
-import { webpageSchema, breadcrumbSchema } from '../lib/schema';
+import { profilePageSchema, breadcrumbSchema } from '../lib/schema';
 
 const title = 'Dilber Öğretmen | Adana Matematik Özel Ders';
 const description =
@@ -12,7 +12,7 @@ const description =
 const path = '/hakkimda';
 
 const schemas = [
-  webpageSchema(path, title, description),
+  profilePageSchema(path, title, description),
   breadcrumbSchema([
     { name: 'Ana Sayfa', path: '/' },
     { name: 'Dilber Öğretmen', path },

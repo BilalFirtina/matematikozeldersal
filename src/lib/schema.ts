@@ -196,6 +196,55 @@ export function courseSchema(options: {
     educationalLevel: options.educationalLevel ?? '5-12. sınıf ve mezun',
     teaches: options.teaches ?? ['Matematik', 'LGS matematik', 'TYT matematik', 'AYT matematik'],
     url: absoluteUrl(options.path),
+    // Google Course rich result: offers + hasCourseInstance zorunlu. Fiyat sitede yok, bu yüzden yalnızca kategori.
+    offers: {
+      '@type': 'Offer',
+      category: 'Paid',
+      availability: 'https://schema.org/InStock',
+      url: absoluteUrl('/ucretler'),
+    },
+    hasCourseInstance: (mode === 'blended' ? ['onsite', 'online'] : [mode]).map((instanceMode) => ({
+      '@type': 'CourseInstance',
+      courseMode: instanceMode,
+      courseWorkload: 'PT1H',
+      instructor: { '@id': ids.person },
+      ...(instanceMode === 'onsite'
+        ? { location: { '@type': 'Place', name: site.address.display, address: { '@type': 'PostalAddress', addressLocality: site.address.locality, addressRegion: site.address.region, addressCountry: site.address.country } } }
+        : {}),
+    })),
+  };
+}
+
+export function profilePageSchema(path: string, title: string, description: string) {
+  return {
+    '@type': 'ProfilePage',
+    '@id': ids.webpage(path),
+    url: absoluteUrl(path),
+    name: title,
+    description,
+    isPartOf: { '@id': ids.website },
+    mainEntity: { '@id': ids.person },
+    inLanguage: 'tr-TR',
+  };
+}
+
+export function blogSchema(path: string, title: string, description: string, posts: { title: string; path: string; datePublished: Date }[]) {
+  return {
+    '@type': 'Blog',
+    '@id': `${site.url}${path}#blog`,
+    url: absoluteUrl(path),
+    name: title,
+    description,
+    inLanguage: 'tr-TR',
+    author: { '@id': ids.person },
+    publisher: { '@id': ids.organization },
+    blogPost: posts.map((post) => ({
+      '@type': 'BlogPosting',
+      headline: post.title,
+      url: absoluteUrl(post.path),
+      datePublished: post.datePublished.toISOString(),
+      author: { '@id': ids.person },
+    })),
   };
 }
 

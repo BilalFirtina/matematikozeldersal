@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import PostCard from '../../components/PostCard.astro';
 import CtaBand from '../../components/CtaBand.astro';
-import { webpageSchema, breadcrumbSchema } from '../../lib/schema';
+import { webpageSchema, breadcrumbSchema, blogSchema } from '../../lib/schema';
 
 const title = 'Blog | Matematik ve Sınav Rehberi';
 const description =
@@ -17,6 +17,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
 
 const schemas = [
   webpageSchema(path, title, description),
+  blogSchema(
+    path,
+    title,
+    description,
+    posts.map((post) => ({ title: post.data.title, path: `/blog/${post.id}`, datePublished: post.data.pubDate })),
+  ),
   breadcrumbSchema([
     { name: 'Ana Sayfa', path: '/' },
     { name: 'Blog', path },
