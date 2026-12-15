@@ -2,7 +2,7 @@
 import { site, waLink } from '../data/site';
 ---
 
-<div class="sticky-cta" aria-label="Hızlı iletişim">
+<div class="sticky-cta" aria-label="Hızlı iletişim" role="region">
   <div class="sticky-cta-inner">
     <a class="btn btn-primary" href={waLink()} target="_blank" rel="noopener">
       WhatsApp
@@ -11,4 +11,36 @@ import { site, waLink } from '../data/site';
       Ara
     </a>
   </div>
+  <button class="sticky-cta-close" type="button" aria-label="Hızlı iletişim çubuğunu kapat">×</button>
 </div>
+
+<script>
+  const bar = document.querySelector<HTMLElement>('.sticky-cta');
+  if (bar) {
+    const setHidden = (hidden: boolean) => {
+      bar.classList.toggle('is-hidden', hidden);
+      document.body.classList.toggle('no-sticky-cta', hidden);
+    };
+
+    if (localStorage.getItem('amod-sticky-closed') === '1') {
+      bar.classList.add('is-dismissed');
+      setHidden(true);
+    }
+
+    bar.querySelector('.sticky-cta-close')?.addEventListener('click', () => {
+      localStorage.setItem('amod-sticky-closed', '1');
+      bar.classList.add('is-dismissed');
+      setHidden(true);
+    });
+
+    const ctaBand = document.querySelector('.cta-band');
+    if (ctaBand && 'IntersectionObserver' in window) {
+      new IntersectionObserver(
+        ([entry]) => {
+          if (!bar.classList.contains('is-dismissed')) setHidden(entry.isIntersecting);
+        },
+        { threshold: 0.15 },
+      ).observe(ctaBand);
+    }
+  }
+</script>

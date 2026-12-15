@@ -98,11 +98,21 @@ const programsActive = site.programNav.some((item) => isActive(item.href));
 </header>
 
 <script>
+  const menus = 'details.mobile-menu[open], details.nav-dropdown[open]';
+
   document.addEventListener('click', (event) => {
-    document.querySelectorAll('details.mobile-menu[open], details.nav-dropdown[open]').forEach((details) => {
+    document.querySelectorAll(menus).forEach((details) => {
       if (details instanceof HTMLDetailsElement && !details.contains(event.target)) {
         details.removeAttribute('open');
       }
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    document.querySelectorAll<HTMLDetailsElement>(menus).forEach((details) => {
+      details.open = false;
+      details.querySelector('summary')?.focus();
     });
   });
 </script>

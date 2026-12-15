@@ -1,5 +1,5 @@
 ---
-import { site, waLink } from '../data/site';
+import { site, waLink, waMessages } from '../data/site';
 
 interface Props {
   title?: string;
@@ -8,15 +8,19 @@ interface Props {
   primaryHref?: string;
   secondaryLabel?: string;
   secondaryHref?: string;
+  formLabel?: string;
+  formHref?: string;
 }
 
 const {
   title = 'Sınıfı ve hedefi konuşalım.',
   text = "Çocuğun sınıfını ve neye hazırlandığını yazın. Uygun saatlere bakıp size döneyim.",
   primaryLabel = "WhatsApp'tan yaz",
-  primaryHref = waLink(),
+  primaryHref = waLink(waMessages.cta),
   secondaryLabel = site.phoneDisplay,
   secondaryHref = site.phoneHref,
+  formLabel = 'Form ile yaz',
+  formHref = '/iletisim',
 } = Astro.props;
 ---
 
@@ -31,6 +35,7 @@ const {
         {primaryLabel}
       </a>
       <a class="btn btn-secondary" href={secondaryHref}>{secondaryLabel}</a>
+      <a class="cta-form-link" href={formHref}>{formLabel}</a>
     </div>
   </div>
 </section>

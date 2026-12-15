@@ -1,9 +1,16 @@
-export type Faq = { q: string; a: string };
+import { waLink, waMessages } from './site';
+
+export type Faq = {
+  q: string;
+  a: string;
+  action?: { label: string; href: string; external?: boolean };
+};
 
 export const homeFaqs: Faq[] = [
   {
     q: 'Dersler yüz yüze mi, online mı yapılıyor?',
     a: "İkisi de olur. Adana'da Seyhan, Çukurova, Yüreğir ve Sarıçam'da eve geliyorum; Adana dışındaysanız Google Meet veya Zoom'dan ders yapıyoruz. Dersler tek öğrenciyle ve 60 dakika.",
+    action: { label: 'Online dersi gör', href: '/online-matematik-ozel-ders' },
   },
   {
     q: 'Hangi sınıf ve sınavlara ders veriyorsunuz?',
@@ -12,14 +19,17 @@ export const homeFaqs: Faq[] = [
   {
     q: 'İlk görüşmede ne yapıyoruz?',
     a: "Önce kısa bir tanışma. Çocuğun sınıfını, hedefini, okulda hangi konuda zorlandığını soruyorum. Sonra seviyesini ölçüp nereden başlayacağımızı söylüyorum.",
+    action: { label: 'WhatsApp\'tan yaz', href: waLink(waMessages.home), external: true },
   },
   {
     q: 'Ücretler ne kadar?',
     a: "Ücreti sitede yazmıyorum. Sınıf, haftada kaç ders yapacağınız ve yüz yüze mi online mı olduğu fiyatı değiştiriyor. WhatsApp'tan yazın, size net söyleyeyim.",
+    action: { label: 'Ücretler nasıl belirleniyor?', href: '/ucretler' },
   },
   {
     q: 'Dersler nerede yapılıyor?',
     a: "Yüz yüze dersler öğrencinin evinde veya Seyhan/Tellidere çevresindeki ders yerinde oluyor. Tam adresi randevu kesinleşince veriyorum. Online dersler Google Meet ya da Zoom'da.",
+    action: { label: 'Adana derslerini gör', href: '/adana-matematik-ozel-ders' },
   },
   {
     q: 'Veliler gelişimi nasıl takip ediyor?',

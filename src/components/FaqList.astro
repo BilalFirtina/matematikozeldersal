@@ -14,6 +14,15 @@ const { faqs } = Astro.props;
       <summary>{faq.q}</summary>
       <div class="faq-answer">
         <p>{faq.a}</p>
+        {faq.action && (
+          <a
+            class="faq-action text-link"
+            href={faq.action.href}
+            {...(faq.action.external ? { target: '_blank', rel: 'noopener' } : {})}
+          >
+            {faq.action.label}
+          </a>
+        )}
       </div>
     </details>
   ))}
