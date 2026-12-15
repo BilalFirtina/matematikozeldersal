@@ -37,10 +37,33 @@ export function organizationSchema() {
     alternateName: site.brand,
     url: site.url,
     description: site.description,
-    telephone: site.phoneDisplay,
+    telephone: site.phoneHref.replace('tel:', ''),
     email: site.email,
     image: imageUrl,
     logo: absoluteUrl(site.logo),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: site.phoneHref.replace('tel:', ''),
+      email: site.email,
+      contactType: 'customer service',
+      availableLanguage: ['Turkish'],
+      areaServed: 'TR',
+    },
+    hasMap: site.mapUrl,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '10:00',
+        closes: '20:00',
+      },
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Saturday', 'Sunday'],
+        opens: '10:00',
+        closes: '18:00',
+      },
+    ],
     address: {
       '@type': 'PostalAddress',
       addressLocality: site.address.locality,
@@ -81,6 +104,7 @@ export function personSchema() {
     '@type': 'Person',
     '@id': ids.person,
     name: site.teacher,
+    url: absoluteUrl('/hakkimda'),
     jobTitle: 'Matematik Öğretmeni',
     image: imageUrl,
     description:
@@ -119,13 +143,18 @@ export function serviceSchema(options: {
   path: string;
   serviceType?: string;
   area?: 'local' | 'online' | 'both';
+  areaName?: string;
   id?: string;
 }) {
   const area =
     options.area === 'online'
       ? [{ '@type': 'Country', name: 'Türkiye' }]
       : options.area === 'local'
-        ? areaServed.filter((item) => item.name !== 'Türkiye')
+        ? areaServed.filter(
+            (item) =>
+              item.name !== 'Türkiye' &&
+              (!options.areaName || item.name === options.areaName || item.name === 'Adana'),
+          )
         : areaServed;
 
   return {

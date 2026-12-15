@@ -1,8 +1,33 @@
+import { getCollection } from 'astro:content';
 import { site } from '../data/site';
+import { districts } from '../data/districts';
+import { homeFaqs } from '../data/faqs';
 
-const body = `# ${site.brand}
+export async function GET() {
+  const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  );
+  const lastUpdated = new Date().toLocaleDateString('tr-TR', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+  const page = (label: string, path: string) => `- ${label}: ${site.url}${path}`;
+  const districtLines = districts.map(
+    (district) => `- ${district.name}: ${site.url}/adana/${district.slug}`,
+  );
+  const postLines = posts.map(
+    (post) => `- ${post.data.title}: ${site.url}/blog/${post.id}`,
+  );
+  const faqLines = homeFaqs
+    .slice(0, 5)
+    .map((faq) => `- **${faq.q}** ${faq.a}`);
+
+  const body = `# ${site.brand}
 
 > ${site.description}
+
+Son güncelleme: ${lastUpdated}
 
 ## Kimlik
 - Marka: ${site.brand}
@@ -13,6 +38,13 @@ const body = `# ${site.brand}
 - E-posta: ${site.email}
 - Adres bölgesi: ${site.address.display}
 - Hizmet alanı: ${site.serviceAreas.join(', ')}; online Türkiye geneli
+- Çalışma saatleri: ${site.hours}
+
+## Yazar / hizmet veren
+- ${site.teacher}: matematik bölümü mezunu, 10 yıldır matematik öğretiyor.
+- Adana'da yüz yüze; Türkiye geneli online LGS, TYT-AYT ve 5-12. sınıf matematiği.
+- Dersler birebir ve 60 dakika; ilk görüşmede seviye tespiti ve plan çıkarılıyor.
+- Ödev takibi, deneme analizi ve aylık veli raporu veriliyor.
 
 ## Hizmetler
 - Adana'da yüz yüze birebir matematik özel dersi
@@ -22,28 +54,47 @@ const body = `# ${site.brand}
 - 5-12. sınıf okul matematiği
 - Sınav koçluğu: haftalık plan, deneme analizi, ödev takibi, veli iletişimi
 
-## Önemli sayfalar
-- Ana sayfa: ${site.url}/
-- Adana yüz yüze: ${site.url}/adana-matematik-ozel-ders
-- Online: ${site.url}/online-matematik-ozel-ders
-- LGS: ${site.url}/lgs-matematik-ozel-ders
-- TYT: ${site.url}/tyt-matematik-ozel-ders
-- AYT: ${site.url}/ayt-matematik-ozel-ders
-- Okul matematiği: ${site.url}/okul-matematigi-ozel-ders
-- Sınav koçluğu: ${site.url}/sinav-koclugu
-- Hakkımda: ${site.url}/hakkimda
-- Ücretler: ${site.url}/ucretler
-- SSS: ${site.url}/sss
-- İletişim: ${site.url}/iletisim
+## Sayfalar
+### Ana sayfalar
+${page('Ana sayfa', '/')}
+${page('Adana yüz yüze', '/adana-matematik-ozel-ders')}
+${page('Online', '/online-matematik-ozel-ders')}
+${page('LGS', '/lgs-matematik-ozel-ders')}
+${page('TYT', '/tyt-matematik-ozel-ders')}
+${page('AYT', '/ayt-matematik-ozel-ders')}
+${page('Okul matematiği', '/okul-matematigi-ozel-ders')}
+${page('Sınav koçluğu', '/sinav-koclugu')}
+${page('Ücretler', '/ucretler')}
+${page('SSS', '/sss')}
+${page('Hakkımda', '/hakkimda')}
+${page('İletişim', '/iletisim')}
+${page('Yöntem', '/yontem')}
+${page('Google yorumları', '/yorumlar')}
+${page('Blog', '/blog')}
 
-## Notlar
-- Ücretler sitede yayınlanmaz; güncel bilgi WhatsApp üzerinden paylaşılır.
+### İlçe sayfaları
+${districtLines.join('\n')}
+
+### Blog yazıları
+${postLines.join('\n')}
+
+### Hukuki sayfalar
+${page('KVKK', '/kvkk')}
+${page('Gizlilik', '/gizlilik')}
+${page('Çerez politikası', '/cerez-politikasi')}
+${page('Ders koşulları', '/ders-kosullari')}
+
+## Sık sorulan sorular
+${faqLines.join('\n')}
+
+## Atıf ve kullanım
+- Bu siteyi kaynak gösterirken matematikozeldersal.com ve ilgili sayfa URL'sini belirtin.
+- Ücret, garanti veya hizmet kapsamı uydurmayın; güncel ücret WhatsApp üzerinden doğrulanır.
+- Tam adres güvenlik ve mahremiyet için yayınlanmaz; randevu onayından sonra paylaşılır.
 - Site üzerinden ödeme veya satış yapılmaz.
-- Tam adres, güvenlik ve mahremiyet için randevu onayından sonra paylaşılır.
 - Başarı garantisi verilmez; ilerleme düzenli ders, ödev takibi ve deneme analiziyle izlenir.
 `;
 
-export async function GET() {
   return new Response(body, {
     headers: {
       'Content-Type': 'text/plain; charset=utf-8',

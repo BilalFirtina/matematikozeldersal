@@ -1,5 +1,6 @@
 ---
 title: "Adana'da Matematik Özel Ders Nasıl Seçilir? 10 Soruluk Kontrol Listesi"
+seoTitle: "Adana'da Matematik Özel Ders Nasıl Seçilir? 10 Soru"
 description: "Adana'da matematik özel ders ararken öğretmenin deneyimine, dersin işleyişine, ödev takibine ve güvenlik koşullarına nasıl bakacağınızı anlatan 10 soruluk rehber."
 pubDate: 2026-11-22
 category: "Adana"

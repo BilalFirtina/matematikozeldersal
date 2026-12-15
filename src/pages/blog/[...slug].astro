@@ -18,7 +18,12 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const path = `/blog/${post.id}`;
-const title = `${post.data.title} | ${site.brand}`;
+const brandSuffix = ` | ${site.teacher}`;
+const seoTitle = post.data.seoTitle ?? post.data.title;
+const title =
+  seoTitle.length + brandSuffix.length <= 65
+    ? `${seoTitle}${brandSuffix}`
+    : seoTitle;
 const description = post.data.description;
 const date = post.data.pubDate.toLocaleDateString('tr-TR', {
   day: 'numeric',
