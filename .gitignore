@@ -4,3 +4,10 @@ dist/
 .env
 .DS_Store
 *.log
+
+# Yerel AI ajanı skill kurulumları (npx skills / impeccable)
+.agents/
+.opencode/
+graft/
+.impeccable/
+.review-*/
